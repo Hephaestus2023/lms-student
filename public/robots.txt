@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api/*
+Disallow: /admin/*
+
+# Host
+Host: https://hephaestus-tech.org
+
+# Sitemaps
+Sitemap: https://hephaestus-tech.org/sitemap.xml

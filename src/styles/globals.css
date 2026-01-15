@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+
+    /* Custom theme variables */
+    --theme-bg: #d9eafd;
+    --theme-surface: rgba(255, 255, 255, 0.8);
+    --theme-border: rgba(255, 255, 255, 0.2);
+    --theme-text: #1a1a1a;
+    --theme-muted: #666666;
+    --theme-primary: #3b81fb;
+    --theme-hover: rgba(255, 255, 255, 0.1);
+    --theme-text-active: #ffffff;
+  }
+
+  .theme-dark {
+    --theme-bg: #1a1a1a;
+    --theme-surface: rgba(30, 30, 30, 0.8);
+    --theme-border: rgba(255, 255, 255, 0.1);
+    --theme-text: #ffffff;
+    --theme-muted: #a0a0a0;
+    --theme-primary: #60a5fa;
+    --theme-hover: rgba(255, 255, 255, 0.05);
+    --theme-text-active: #ffffff;
+  }
+
+  .theme-ocean {
+    --theme-bg: #0f172a;
+    --theme-surface: rgba(30, 58, 138, 0.8);
+    --theme-border: rgba(59, 130, 246, 0.2);
+    --theme-text: #e2e8f0;
+    --theme-muted: #94a3b8;
+    --theme-primary: #3b82f6;
+    --theme-hover: rgba(59, 130, 246, 0.1);
+    --theme-text-active: #ffffff;
+  }
+
+  .theme-sunset {
+    --theme-bg: #fef3c7;
+    --theme-surface: rgba(255, 255, 255, 0.8);
+    --theme-border: rgba(245, 158, 11, 0.2);
+    --theme-text: #92400e;
+    --theme-muted: #d97706;
+    --theme-primary: #f59e0b;
+    --theme-hover: rgba(245, 158, 11, 0.1);
+    --theme-text-active: #ffffff;
+  }
+
+  .theme-forest {
+    --theme-bg: #ecfdf5;
+    --theme-surface: rgba(255, 255, 255, 0.8);
+    --theme-border: rgba(34, 197, 94, 0.2);
+    --theme-text: #166534;
+    --theme-muted: #16a34a;
+    --theme-primary: #22c55e;
+    --theme-hover: rgba(34, 197, 94, 0.1);
+    --theme-text-active: #ffffff;
+  }
+}
+
+@layer base {
+  .bg-theme-primary {
+    background-color: var(--theme-bg);
+  }
+
+  .bg-theme-surface {
+    background-color: var(--theme-surface);
+  }
+
+  .bg-theme-hover {
+    background-color: var(--theme-hover);
+  }
+
+  .border-theme-primary {
+    border-color: var(--theme-border);
+  }
+
+  .text-theme-primary {
+    color: var(--theme-text);
+  }
+
+  .text-theme-muted {
+    color: var(--theme-muted);
+  }
+
+  .text-theme-primary {
+    color: var(--theme-primary);
+  }
+
+  .text-theme-primary-active {
+    color: var(--theme-text-active);
+  }
+
+  .bg-theme-primary {
+    background-color: var(--theme-primary);
+  }
+}
+
+@layer utilities {
+  .bg-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Loading animation */
+.loading {
+  display: inline-block;
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.loading div {
+  position: absolute;
+  top: 33px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #3b81fb;
+  animation-timing-function: cubic-bezier(0, 1, 1, 0);
+}
+
+.loading div:nth-child(1) {
+  left: 8px;
+  animation: loading1 0.6s infinite;
+}
+
+.loading div:nth-child(2) {
+  left: 8px;
+  animation: loading2 0.6s infinite;
+}
+
+.loading div:nth-child(3) {
+  left: 32px;
+  animation: loading2 0.6s infinite;
+}
+
+.loading div:nth-child(4) {
+  left: 56px;
+  animation: loading3 0.6s infinite;
+}
+
+@keyframes loading1 {
+  0% {
+    transform: scale(0);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes loading3 {
+  0% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(0);
+  }
+}
+
+@keyframes loading2 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(24px, 0);
+  }
+}

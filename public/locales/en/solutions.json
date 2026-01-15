@@ -1,0 +1,225 @@
+{
+  "AiEducation": {
+    "hero": {
+      "tag": "🎓 AI-Powered Education Platform",
+      "title": "LearnTech - The Future of Education",
+      "subtitle": "Personalized Learning. Intelligent Delivery. Scalable Impact.",
+      "description": "LearnTech is an advanced AI platform designed to revolutionize how education is delivered, managed, and experienced. Developed by Hephaestus Technology, LearnTech empowers educational institutions, content providers, and training organizations with intelligent automation, adaptive learning, and real-time insight."
+    },
+    "featuresSection": {
+      "title": "💡 What LearnTech Delivers",
+      "description": "AI-Powered Solutions for Education and Training."
+    },
+    "features": {
+      "aiContentManagement": {
+        "title": "Save time on lesson planning and preparation",
+        "description": "Empower instructors with tools to automate lesson planning and content organization, reducing prep time while ensuring high-quality, personalized materials."
+      },
+      "adaptiveLearning": {
+        "title": "Automated grading and real-time feedback to reduce teacher workload",
+        "description": "LearnTech leverages AI to auto-grade assignments and provide instant feedback to students, easing administrative burdens so teachers can focus on teaching."
+      },
+      "realTimeAnalytics": {
+        "title": "Deploy learning forums and build SEO-friendly content for teaching and communication",
+        "description": "Enable interactive learning through integrated forums while supporting the creation of SEO-optimized content for teaching, branding, and communication."
+      },
+      "seamlessIntegration": {
+        "title": "AI-powered learning assistant for students",
+        "description": "An AI assistant that tracks progress, answers questions, and provides personalized study recommendations in real time—keeping students engaged and on track."
+      }
+    },
+    "benefitsSection": {
+      "heading": "🚀 Core Capabilities",
+      "description": "Powerful AI-driven features that transform educational experiences",
+      "badge": "EDTECH AI"
+    },
+    "benefits": {
+      "automatedCourseCustomization": {
+        "title": "Automated Course Customization",
+        "description": "Generate personalized learning paths, quizzes, and feedback loops at scale."
+      },
+      "intelligentPerformanceMonitoring": {
+        "title": "Intelligent Performance Monitoring",
+        "description": "Predict learner outcomes and intervene proactively with AI-powered alerts."
+      },
+      "aiTutoringAssistant": {
+        "title": "AI Tutoring Assistant",
+        "description": "Let students ask questions and receive instant support through an intelligent virtual tutor powered by LearnTech."
+      },
+      "enterpriseGradeComplianceSecurity": {
+        "title": "Enterprise-Grade Compliance & Security",
+        "description": "Meets global education standards and privacy regulations like FERPA, COPPA, and GDPR."
+      }
+    },
+    "stats": {
+      "lessonsGenerated": {
+        "label": "Lessons Generated",
+        "change": "+18% this month"
+      },
+      "avgEngagement": {
+        "label": "Avg. Engagement",
+        "change": "+7% from last term"
+      }
+    },
+    "whoIsItFor": {
+      "heading": "🎯 Who Uses LearnTech?",
+      "subheading": "The perfect solution for education leaders seeking AI-powered transformation",
+      "items": {
+        "schools": "Schools & Universities upgrading from static platforms to dynamic, AI-enhanced systems",
+        "corporate": "Corporate L&D Teams looking to scale training while improving outcomes",
+        "edtech": "EdTech Providers seeking a robust AI engine to power their learning products"
+      }
+    }
+  },
+  "AiArchitectEngineering": {
+    "hero": {
+      "tag": "🏗️ AEC Agent by Hephaestus Technology",
+      "title": "The AI-Powered Architecture & Compliance Assistant",
+      "subtitle": "Smart Design Validation. Regulatory Confidence. Institutional Intelligence.",
+      "description": "AEC Agent is an enterprise AI solution purpose-built for the architecture, engineering, and construction (AEC) industry. It seamlessly integrates into BIM workflows to automate code compliance, optimize design quality, and learn from your project history."
+    },
+    "features": [
+      {
+        "title": "Multi-Agent Automation for Smarter Revit Design",
+        "description": "Upload your RVT file and describe the changes you need—our intelligent agent will automatically update the model for you. No manual editing, just fast, AI-powered precision tailored to architectural intent."
+      },
+      {
+        "title": "Automated DWG File Editing via Natural Language",
+        "description": "Upload your DWG file and describe your intent—our specialized agent will automatically apply the required updates. Save time on repetitive tasks and focus on design, not drafting."
+      },
+      {
+        "title": "Instant Cost Estimation with BIM Analysis",
+        "description": "Our assistant analyzes your building model and generates an accurate, detailed cost estimate in Excel format within seconds—ready to integrate with your budgeting tools or procurement systems."
+      },
+      {
+        "title": "AI-Powered Compliance Checks with PDF Reporting",
+        "description": "Instantly detect code violations and receive context-aware, intelligent design recommendations—right within your modeling environment. Stay compliant as you work, with downloadable PDF reports for documentation."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Direct Support for RVT, DWG & IFC Formats",
+        "description": "No need for file conversion — agents work directly with your BIM data to update and analyze models in native formats."
+      },
+      {
+        "title": "Built-In Regulatory Intelligence",
+        "description": "Tap into a growing, smart code library that adapts to local, national, and international regulations — always up to date, always relevant."
+      },
+      {
+        "title": "Seamless In-Tool Integration",
+        "description": "Receive real-time design feedback, compliance checks, and automated updates directly within your modeling software — no need to switch tools."
+      },
+      {
+        "title": "Learning from Past Projects",
+        "description": "Our agents build organizational memory by learning from previous models — surfacing common issues, design patterns, and optimal solutions."
+      },
+      {
+        "title": "Design Consistency & Quality Metrics",
+        "description": "Measure how your designs align with internal standards, project goals, and code compliance — with clear, score-based insights."
+      }
+    ],
+    "featuresSection": {
+      "title": "⚙️ Core Capabilities",
+      "description": "Powerful AI features designed specifically for architecture, engineering, and construction workflows."
+    },
+    "benefitsSection": {
+      "heading": "🔧 Key Features",
+      "description": "Designed to integrate seamlessly with your existing BIM workflow",
+      "badge": "AEC AI"
+    },
+    "stats": [
+      {
+        "label": "Models Automated",
+        "value": "870+",
+        "change": "+22% this month"
+      },
+      {
+        "label": "Time Saved",
+        "value": "38%",
+        "change": "vs traditional workflows"
+      }
+    ],
+    "whoIsItFor": {
+      "heading": "👷‍♀️ Perfect For",
+      "subheading": "Organizations that manage complex design projects and compliance requirements",
+      "items": {
+        "architecture_firms": "Architecture firms seeking design automation and internal knowledge retention",
+        "engineering_teams": "Engineering teams managing complex rule sets and recurring project types",
+        "construction_firms": "Construction firms aiming to reduce RFIs and delays due to design errors",
+        "large_enterprises": "Large enterprises with decades of design history and complex workflows"
+      }
+    }
+  },
+  "AiDigitalMarketing": {
+    "hero": {
+      "tag": "🤖 AI-Powered Marketing Agent",
+      "title": "CHOW - Your AI Marketing Agent",
+      "subtitle": "Smart. Seamless. Self-Sufficient.",
+      "description": "Transform your digital marketing from a manual grind into an intelligent, fully automated operation that launches, manages, and optimizes campaigns — without lifting a finger."
+    },
+    "features": {
+      "aiDrivenCms": {
+        "title": "Train AI agents to build sustainable content that drives traffic",
+        "description": "CHOW enables businesses to train AI to generate brand-aligned, long-lasting content that consistently attracts and retains traffic over time."
+      },
+      "automatedCampaign": {
+        "title": "Automate multi-channel marketing on Facebook, Instagram, and LinkedIn",
+        "description": "Launch and manage campaigns across multiple social platforms with tailored content for each channel—maximizing reach while saving time."
+      },
+      "socialIntegration": {
+        "title": "Optimize content using your existing content database",
+        "description": "CHOW analyzes and repurposes your existing content assets to deliver optimized messaging that aligns with business goals and audience segments."
+      },
+      "dataDrivenPersonalization": {
+        "title": "Data-Driven Personalization",
+        "description": "CHOW connects directly to your user database, analyzing behavioral data and segment insights to craft content that speaks to each audience — increasing engagement and driving ROI."
+      }
+    },
+    "featuresSection": {
+      "title": "⚙️ What we offer",
+      "description": "AI-Powered Digital Marketing Solutions."
+    },
+    "benefitsSection": {
+      "heading": "💼 Built for Enterprise",
+      "description": "CHOW is designed specifically for large organizations that need sophisticated marketing automation at scale, without sacrificing quality or control.",
+      "badge": "ENTERPRISE AI"
+    },
+    "benefits": {
+      "effortlessScalability": {
+        "title": "Effortless Scalability",
+        "description": "Run multiple, complex campaigns with zero manual oversight"
+      },
+      "zeroLearningCurve": {
+        "title": "Zero Learning Curve",
+        "description": "Simple onboarding, intuitive UX, full automation"
+      },
+      "enterpriseReady": {
+        "title": "Enterprise-Ready",
+        "description": "Built with security, compliance, and integration flexibility in mind"
+      },
+      "alwaysOnOptimization": {
+        "title": "Always-On Optimization",
+        "description": "CHOW constantly refines content and campaign strategy based on real-time performance"
+      }
+    },
+    "stats": {
+      "generated": {
+        "label": "Generated"
+      },
+      "engagement": {
+        "label": "Engagement"
+      }
+    },
+    "whoIsItFor": {
+      "heading": "🎯 Who Is CHOW For?",
+      "subheading": "The perfect solution for businesses with complex marketing needs",
+      "items": {
+        "marketingLeaders": "Enterprise marketing leaders seeking automation without losing control",
+        "largeTeams": "Teams managing large user databases and needing personalized content at scale",
+        "businesses": "Businesses looking to streamline operations across major social platforms"
+      }
+    }
+  },
+  "Book a demo": "Book a Demo",
+  "Download overview": "Download Overview"
+}

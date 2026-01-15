@@ -1,0 +1,510 @@
+{
+  "navigation": {
+    "home": "Trang chủ",
+    "about": "Về chúng tôi",
+    "services": "Dịch vụ",
+    "projects": "Dự án",
+    "solutions": "Giải pháp"
+  },
+  "testimonial": {
+    "clientDmitriiVasiukov": "Chúng tôi đã mời Hephaestus Tech tham gia để cải tiến quy trình phân tích dữ liệu, và các giải pháp AI của họ đã vượt xa mong đợi. Thời gian xử lý giảm rõ rệt và các insight hiện tại sắc bén, dễ hành động hơn. Điều này mang lại cho đội ngũ chúng tôi lợi thế cạnh tranh trong việc ra quyết định nhanh chóng và thông minh hơn.",
+    "clientRonGriffin": "Hephaestus Tech mang đến những chiến lược thay đổi cách chúng tôi phát triển. Năng suất tăng vọt – chất lượng code cao hơn và tốc độ đổi mới nhanh hơn trước đây. Cách tiếp cận của họ rất phù hợp với mục tiêu của chúng tôi.",
+    "clientAaqibSali": "Việc tích hợp công cụ AI của họ vào quy trình đã tạo ra bước ngoặt. Các dự án từng bị kéo dài nay đã được tối ưu hóa, và khách hàng nhận thấy sự cải thiện về chất lượng và tốc độ. Đây là công nghệ thực tế tạo ra khác biệt rõ rệt.",
+    "clientThuHangDo": "Chúng tôi đã tận dụng chuyên môn AI của họ cho các chiến dịch marketing, và kết quả rất ấn tượng. Mức độ tương tác khách hàng tăng lên, và chúng tôi đạt được mục tiêu với chiến lược dựa trên dữ liệu sắc bén hơn.",
+    "clientHaNganNgo": "Quy trình đánh giá của chúng tôi trước đây mất rất nhiều thời gian, nhưng công cụ của họ đã thay đổi điều đó. Giờ đây, chúng tôi xử lý được nhiều hồ sơ hơn với độ chính xác cao hơn và ít công sức hơn.",
+    "clientNguyenHaiAnh": "AI của họ đã mang đến sức sáng tạo mới cho nhóm thiết kế. Không chỉ hiệu quả hơn mà còn như một đối tác sáng tạo luôn truyền cảm hứng. Chúng tôi hoàn thành dự án nhanh hơn và sáng tạo hơn nhiều."
+  },
+  "AI for Education": "AI cho giáo dục",
+  "AI for Digital Marketing": "AI cho marketing số",
+  "AI for Architect Engineering": "AI cho kiến trúc và kỹ sư",
+  "Book a Free Consultation": "Đặt lịch hẹn miễn phí",
+  "Scroll down to learn more": "Cuộn xuống để tìm hiểu thêm",
+
+  "headline": "Thúc đẩy doanh nghiệp với Giải pháp Marketing & Công nghệ số thông minh",
+  "subheadline": "Chuyên cung cấp công nghệ marketing tiên tiến và giải pháp chuyển đổi số.",
+  "who_we_are": "Chúng tôi là ai",
+  "vision": {
+    "title": "Tầm nhìn",
+    "description": "Trở thành nhà cung cấp hàng đầu trong chuyển đổi số và tối ưu hiệu suất doanh nghiệp."
+  },
+  "founded": "HEPHAESTUS TECH được thành lập.",
+  "employees": "Nhân viên",
+  "clients": "Khách hàng hài lòng",
+  "offices": "Văn phòng trên toàn thế giới",
+  "mission": {
+    "title": "Sứ mệnh",
+    "point1": "Kết nối doanh nghiệp với khách hàng thông qua công nghệ D2C hiện đại.",
+    "point2": "Cung cấp giải pháp AI tiết kiệm chi phí với hiệu quả tối đa.",
+    "point3": "Tạo giá trị bền vững cho mọi đối tác."
+  },
+  "welcome": {
+    "heading_line1": "Thông điệp từ",
+    "heading_line2": "Nhà sáng lập - DƯƠNG NGÔ",
+    "typing_message": "Tại <company>Hephaestus Tech</company>, chúng tôi tin rằng <quote>AI không nhằm thay thế con người — mà nhằm trao quyền cho họ</quote>. Sứ mệnh của chúng tôi là hỗ trợ các doanh nghiệp trong lĩnh vực kiến trúc, kỹ thuật và xây dựng <ai>khai thác tối đa tiềm năng của trí tuệ nhân tạo</ai> để đổi mới phương thức làm việc — không phải trong tương lai, mà là ngay từ hôm nay."
+  },
+  "services_heading": "Dịch vụ của chúng tôi",
+  "services": [
+    {
+      "title": "Chuyển đổi số trong marketing",
+      "description": "Cách mạng hóa thương hiệu của bạn với các chiến lược marketing thông minh dựa trên công nghệ."
+    },
+    {
+      "title": "Phân tích dữ liệu và tối ưu hiệu suất",
+      "description": "Khai thác thông tin chuyên sâu và tối đa hóa ROI thông qua dữ liệu và phân tích theo thời gian thực."
+    },
+    {
+      "title": "Phát triển thương mại điện tử",
+      "description": "Xây dựng các cửa hàng trực tuyến mượt mà, có thể mở rộng để thúc đẩy doanh số và làm hài lòng khách hàng."
+    },
+    {
+      "title": "Phát triển CRM, ERP và Hệ thống SaaS nội bộ",
+      "description": "Hệ thống tùy chỉnh để hợp lý hóa hoạt động và hỗ trợ tăng trưởng."
+    },
+    {
+      "title": "Ứng dụng AI, Cloud và phân tích dữ liệu",
+      "description": "Trao quyền cho doanh nghiệp với các giải pháp thông minh trên nền tảng đám mây và phân tích."
+    }
+  ],
+  "howWeWork": {
+    "title": "Quy trình làm việc của chúng tôi",
+    "steps": {
+      "consultation": {
+        "title": "Tư vấn",
+        "content": "Giai đoạn này bao gồm việc tìm hiểu nhu cầu kinh doanh, đánh giá các quy trình hiện tại và xác định những thách thức. Các chuyên gia đưa ra khuyến nghị dựa trên các thực tiễn tốt nhất trong ngành để xác định mục tiêu rõ ràng và tiêu chí thành công."
+      },
+      "planning": {
+        "title": "Lập kế hoạch",
+        "content": "Một lộ trình chiến lược được xây dựng với các mốc thời gian, phân bổ tài nguyên và chỉ số hiệu suất chính (KPI) được xác định. Các biện pháp quản lý rủi ro và tuân thủ được thiết lập để đảm bảo thực hiện suôn sẻ."
+      },
+      "implementation": {
+        "title": "Triển khai",
+        "content": "Giải pháp được triển khai và tích hợp, sau đó là kiểm tra hệ thống và đào tạo nhân viên. Việc giám sát liên tục đảm bảo hiệu quả và cho phép điều chỉnh kịp thời khi cần thiết."
+      },
+      "optimization": {
+        "title": "Tối ưu hóa",
+        "content": "Các đánh giá hiệu suất định kỳ giúp tinh chỉnh quy trình và thích ứng với những thay đổi của thị trường. Phản hồi từ người dùng và các bên liên quan đảm bảo cải tiến liên tục cho sự thành công lâu dài."
+      }
+    }
+  },
+  "listCaseProject": {
+    "title": "Dự án mới nhất của chúng tôi"
+  },
+  "hearFromOurClients": {
+    "title": "Khách hàng nói gì về chúng tôi"
+  },
+  "Boost your creativity with AI solutions": "Khơi nguồn sáng tạo với công nghệ AI",
+  "Contact us": "Liên hệ với chúng tôi",
+  "Email us at": "Gửi email cho chúng tôi tại",
+  "readLess": "Thu gọn",
+  "readMore": "Đọc thêm",
+  "readStory": "Đọc thêm",
+
+  "case": {
+    "cyber-vault": {
+      "title": "Cyber Vault",
+      "type": "Tác nhân AI cho Quản lý Tài sản Kỹ thuật số",
+      "desc": {
+        "1": "Phát triển hệ thống quản lý tài sản kỹ thuật số ứng dụng AI giúp đầu tư hiệu quả hơn.",
+        "2": "Tích hợp thuật toán học máy để tự động phân tích các tài sản tiền mã hóa.",
+        "3": "Triển khai tác nhân đầu tư thông minh giúp xây dựng danh mục đầu tư dựa trên hồ sơ rủi ro của người dùng."
+      }
+    },
+    "my-check": {
+      "title": "My Check",
+      "type": "Tích hợp AI cho Kiểm tra Lý lịch và Xác minh",
+      "desc": {
+        "1": "Tích hợp AI vào quy trình kiểm tra lý lịch và xác minh nhằm tăng cường độ tin cậy và hiệu quả.",
+        "2": "Tự động hóa quá trình xác minh với khả năng đối chiếu dữ liệu chính xác từ nhiều nguồn.",
+        "3": "Rút ngắn thời gian xác minh thông tin, giảm sai sót và tối ưu hóa quá trình ra quyết định.",
+        "4": "Thiết lập tiêu chuẩn mới cho dịch vụ xác minh nhanh chóng và đáng tin cậy."
+      }
+    },
+    "archivina": {
+      "title": "Archivina",
+      "type": "Tác nhân AI cho Kiến trúc và Kỹ thuật",
+      "desc": {
+        "1": "Phát triển tác nhân AI hỗ trợ tự động hóa các công việc trong lĩnh vực kiến trúc và kỹ thuật.",
+        "2": "Tự động tạo thiết kế và mô phỏng độ ổn định kết cấu một cách chính xác.",
+        "3": "Tối ưu các phương án thiết kế dựa trên các tham số đầu vào như ngân sách và mục tiêu bền vững."
+      }
+    },
+    "icls-tech": {
+      "title": "ICLS Tech",
+      "type": "Tác nhân AI cho Giáo dục",
+      "desc": {
+        "1": "Xây dựng hệ thống quản lý học tập (LMS) ứng dụng AI giúp cá nhân hóa quá trình học tập.",
+        "2": "Thiết kế lộ trình học phù hợp dựa trên phân tích dữ liệu hiệu suất của học sinh.",
+        "3": "Tự động chấm điểm và cung cấp phản hồi theo thời gian thực, giảm tải công việc hành chính cho giáo viên.",
+        "4": "Nâng cao kết quả học tập và hỗ trợ giảng dạy hiệu quả hơn trong các cơ sở giáo dục."
+      }
+    }
+  },
+  "home": {
+    "ourService": {
+      "title": "Khám phá những gì chúng tôi cung cấp",
+      "itemTitle": {
+        "1": "Phát triển ứng dụng web",
+        "2": "AWS Cloud Computing",
+        "3": "Chuyển đổi số",
+        "4": "Phát triển phần mềm Fintech"
+      },
+      "itemDescription": {
+        "1": "Đánh giá và giảm thiểu rủi ro cho ý tưởng của bạn, đồng thời tận dụng chuyên môn phát triển web của chúng tôi.",
+        "2": "Mục tiêu của chúng tôi là giúp bạn thúc đẩy tăng trưởng linh hoạt thông qua giải pháp AWS tin cậy và có thể mở rộng.",
+        "3": "Xây dựng lợi thế cạnh tranh và đạt vị thế dẫn đầu thị trường bằng cách triển khai công nghệ chiến lược trang bị cho doanh nghiệp của bạn trong tương lai.",
+        "4": "Mục tiêu của chúng tôi là cung cấp giải pháp FinTech accessible, an toàn và tiên tiến để trao quyền cho bạn."
+      }
+    },
+    "banner": {
+      "title": "Công ty phát triển sản phẩm và chuyển đổi số bằng công nghệ AI",
+      "description": "Cung cấp giải pháp tin cậy cho Web, FinTech, AI/ML và nhiều hơn nữa."
+    },
+    "drivenApproach": {
+      "title": "Phương pháp thành công",
+      "subTitle": {
+        "0": "Tầm nhìn",
+        "1": "Khám phá và Chiến lược",
+        "2": "Đạt được Mục tiêu Tối ưu",
+        "3": "Phát triển và Kiểm tra",
+        "4": "Xây dựng cho Tăng trưởng"
+      },
+      "content": {
+        "0": "Những sản phẩm thành công không bao giờ được tạo ra một cách đơn độc. Chúng tôi làm việc như một đội ngũ với các đối tác để tự hào tạo ra những sản phẩm mà mọi người sẽ yêu thích.",
+        "1": "Không có sản phẩm thành công nào được tạo ra mà không có nghiên cứu đúng đắn. Chúng tôi tìm hiểu cả bối cảnh cạnh tranh và công nghệ để đảm bảo ứng dụng của bạn luôn tiên tiến trên mọi phương diện.",
+        "2": "Đội ngũ của chúng tôi hợp tác và thiết kế hành trình người dùng cùng với wireframes để phát triển một cái nhìn độc đáo về trải nghiệm người dùng. Tất cả chúng ta đều thắng khi một UX mượt mà giao thoa với trải nghiệm người dùng được thiết kế phong phú.",
+        "3": "Với chuyên môn phát triển full-stack, đội ngũ của chúng tôi mạnh mẽ và tài năng. Chúng tôi liên tục kiểm thử trong suốt giai đoạn phát triển dự án để đảm bảo chỉ sản phẩm chất lượng cao nhất được giao đến tay bạn.",
+        "4": "Ra mắt dự án của bạn là một cột mốc lớn, nhưng vẫn cần chứng minh hiệu quả để tối đa hóa sự phát triển. Chúng tôi sẵn sàng hỗ trợ ứng dụng của bạn sau khi phát hành với việc bảo trì và cải tiến để số lượng người dùng hài lòng ngày càng tăng."
+      }
+    },
+    "offerBanner": {
+      "title": "Khám phá những gì chúng tôi cung cấp"
+    },
+    "expertise": {
+      "title": "Chuyên môn của chúng tôi",
+      "items": {
+        "subTitle": {
+          "0": "Giải pháp AI",
+          "1": "Phân tích dữ liệu + Thông tin kinh doanh",
+          "2": "Đám mây",
+          "3": "Chuyển đổi số"
+        },
+        "content": {
+          "0": "Chúng tôi mang lại lợi thế cạnh tranh bằng cách tận dụng AI để tự động hóa và cải thiện quy trình nhằm tối ưu hóa giá trị tổng thể.",
+          "1": "Chúng tôi giúp bạn xác định các mục tiêu kinh doanh rõ ràng, xây dựng và tích hợp các điểm dữ liệu để thúc đẩy và tăng trưởng lợi nhuận.",
+          "2": "Chúng tôi có thể giúp bạn xây dựng từ đầu hoặc áp dụng các phương pháp tốt nhất để tối ưu hóa hạ tầng hoặc hệ thống đám mây hiện có.",
+          "3": "Chúng tôi hỗ trợ doanh nghiệp áp dụng các công nghệ số để cải thiện hiệu quả và nâng cao trải nghiệm khách hàng."
+        }
+      }
+    }
+  },
+  "Web Development": "Phát triển Web",
+  "Marketing Analytics": "Phân tích tiếp thị",
+  "Fintech": "Fintech",
+  "AI Integrations": "Tích hợp AI",
+  "More Options": "Thêm tùy chọn",
+  "Learn what Hephaestus can do for you…": "Tìm hiểu Hephaestus có thể làm gì cho bạn…",
+  "I want to": "Tôi muốn",
+  "Drive efficiency with software and automation to make smarter and faster decisions.": "Nâng cao hiệu suất với phần mềm và tự động hóa để đưa ra quyết định thông minh và nhanh hơn.",
+  "Create a differentiator with automating our playbook to increase my company’s valuation.": "Tạo lợi thế cạnh tranh bằng cách tự động hóa lộ trình phát triển để tăng giá trị công ty.",
+  "Create multiple touchpoints and automate our processes.": "Tạo nhiều điểm tiếp cận và tự động hóa các quy trình.",
+  "Fuel growth by creating a platform with subscription, productized services, eCommerce, and marketplace.": "Thúc đẩy tăng trưởng bằng cách tạo nền tảng với dịch vụ đăng ký, dịch vụ sản phẩm hóa, thương mại điện tử, và chợ trực tuyến.",
+  "Utilize AI technology and RPA to help automate our processes.": "Sử dụng công nghệ AI và RPA để hỗ trợ tự động hóa các quy trình.",
+  "Increase our efficiency by automating systems that don’t communicate with each other.": "Tăng hiệu quả bằng cách tự động hóa các hệ thống không liên lạc với nhau.",
+  "Utilize analytics to drive customer feedback and success KPIs to improve our processes.": "Sử dụng phân tích dữ liệu để thúc đẩy phản hồi khách hàng và cải thiện chỉ số KPI thành công trong quy trình của chúng tôi.",
+  "Modernize our legacy platform with modern stack and user experience.": "Hiện đại hóa nền tảng cũ bằng công nghệ và trải nghiệm người dùng hiện đại.",
+  "Build a robust software platform with databases, cloud architecture, and security.": "Xây dựng nền tảng phần mềm mạnh mẽ với cơ sở dữ liệu, kiến trúc đám mây, và bảo mật.",
+  "Use a modern data stack to implement data lake and reporting.": "Sử dụng công nghệ dữ liệu hiện đại để triển khai kho dữ liệu và báo cáo.",
+  "Bring AI, automation, and identify management into our business.": "Đưa AI, tự động hóa, và quản lý nhận dạng vào doanh nghiệp của chúng tôi.",
+  "Automate all my gaps in the sales and marketing process with RPA and AI.": "Tự động hóa tất cả các lỗ hổng trong quy trình bán hàng và tiếp thị bằng RPA và AI.",
+  "Create a differentiator by building a custom CRM for our business.": "Tạo sự khác biệt bằng cách xây dựng CRM tùy chỉnh cho doanh nghiệp của chúng tôi.",
+  "Create a modern website and chatbot to drive higher conversion and impact.": "Tạo trang web hiện đại và chatbot để tăng tỷ lệ chuyển đổi và tác động.",
+  "Scrape data and build a marketing workflow to better leverage my data on my marketing campaigns.": "Cào dữ liệu và xây dựng quy trình tiếp thị để tận dụng tốt hơn dữ liệu trong các chiến dịch tiếp thị của tôi.",
+  "Business Leader": "Lãnh đạo kinh doanh",
+  "Operations Leader": "Lãnh đạo hoạt động",
+  "Technology Leader": "Lãnh đạo công nghệ",
+  "Sales Leader": "Lãnh đạo bán hàng",
+  "Services": "Dịch vụ",
+  "Advanced Analytics": "Phân Tích Nâng Cao",
+  "Gain insights into content performance and refine your strategies with AI-powered analytics.": "Thu thập thông tin chi tiết về hiệu suất nội dung và tối ưu chiến lược của bạn với phân tích hỗ trợ bởi AI.",
+  "AI Blog": "Blog AI",
+  "Boost your content strategy with unlimited AI-written blog posts! Expert-level quality, human-like readability, and industry-standard precision—perfect for driving engagement and credibility.": "Tăng cường chiến lược nội dung của bạn với các bài viết blog không giới hạn được viết bởi AI! Chất lượng chuyên nghiệp, dễ đọc như con người và độ chính xác chuẩn mực ngành hoàn hảo để thúc đẩy sự tương tác và uy tín.",
+  "AI Banner Generation": "Tạo Banner AI",
+  "Instantly create stunning, professional banners with AI-driven design, tailored templates, and brand integration for impactful campaigns across social media, ads, or websites.": "Tạo ngay lập tức các banner ấn tượng, chuyên nghiệp với thiết kế điều khiển bằng AI, mẫu tùy chỉnh và tích hợp thương hiệu cho các chiến dịch hiệu quả trên mạng xã hội, quảng cáo hoặc trang web.",
+  "AI Video Creation": "Tạo Video AI",
+  "Simplify video production with AI, creating captivating TikTok trends or polished LinkedIn content using smart edits, scene suggestions, and seamless storytelling.": "Đơn giản hóa sản xuất video với AI, tạo ra các xu hướng TikTok hấp dẫn hoặc nội dung LinkedIn chất lượng cao bằng các chỉnh sửa thông minh, gợi ý cảnh quay và kể chuyện mượt mà.",
+  "AI Analytics": "Phân Tích AI",
+  "Unlock actionable insights with AI-powered analytics, transforming complex data into visualized trends for smarter, faster decision-making across your business operations.": "Khám phá những thông tin hữu ích từ phân tích AI, chuyển đổi dữ liệu phức tạp thành các xu hướng trực quan để đưa ra quyết định thông minh và nhanh chóng hơn trong các hoạt động kinh doanh của bạn.",
+  "AI Workforce Optimization": "Tối Ưu Lực Lượng Lao Động AI",
+  "Optimize team performance with real-time AI tracking, offering productivity metrics, task management, and streamlined workflows to enhance efficiency.": "Tối ưu hiệu suất đội nhóm với theo dõi thời gian thực của AI, cung cấp các chỉ số năng suất, quản lý công việc và quy trình làm việc tối ưu để nâng cao hiệu quả.",
+  "AI Social Media Planning": "Lập Kế Hoạch Truyền Thông Xã Hội AI",
+  "Automate content schedules and strategies with AI, ensuring personalized posts, optimal timing, and increased engagement across all your platforms.": "Tự động hóa lịch trình và chiến lược nội dung với AI, đảm bảo bài đăng được cá nhân hóa, thời gian đăng tối ưu và gia tăng sự tương tác trên tất cả các nền tảng của bạn.",
+  "More Detail on Our Services": "Tìm hiểu thêm về dịch vụ của chúng tôi",
+  "Leveraging technology for your business growth.": "Sử dụng công nghệ để thúc đẩy tăng trưởng kinh doanh của bạn.",
+  "Build Fast, Flexible Websites with": "Xây dựng Website nhanh chóng, linh hoạt với",
+  "Transform your online presence with state-of-the-art web development using Next.js and Sanity. Designed for performance, scalability, and ease of use, our solutions are tailored to help your business thrive.": "Biến đổi sự hiện diện trực tuyến của bạn bằng công nghệ phát triển web hiện đại sử dụng Next.js và Sanity. Được thiết kế để có hiệu suất, khả năng mở rộng và dễ sử dụng, các giải pháp của chúng tôi được thiết kế riêng để giúp doanh nghiệp của bạn phát triển mạnh mẽ.",
+  "Why Choose a Headless CMS?": "Tại sao nên chọn Headless CMS?",
+  "Effortless Content Management": "Quản lý nội dung dễ dàng",
+  "Empower your marketing team or non-tech users to edit and update content instantly—no developer required.": "Trao quyền cho nhóm tiếp thị hoặc người dùng không am hiểu công nghệ của bạn để chỉnh sửa và cập nhật nội dung ngay lập tức—không cần nhà phát triển.",
+  "Blazing Fast Performance": "Hiệu suất cực nhanh",
+  "Enjoy lightning-fast load times and exceptional user experience.": "Tận hưởng thời gian tải cực nhanh và trải nghiệm người dùng đặc biệt.",
+  "Unmatched Flexibility": "Tính linh hoạt vô song",
+  "Fully customizable to align with your brand’s unique identity.": "Có thể tùy chỉnh hoàn toàn để phù hợp với bản sắc độc đáo của thương hiệu bạn.",
+  "Future-Ready Technology": "Công nghệ sẵn sàng cho tương lai",
+  "Built to scale with your business needs.": "Được xây dựng để mở rộng quy mô theo nhu cầu kinh doanh của bạn.",
+  "Who Is This Solution For?": "Giải pháp này dành cho ai?",
+  "Small and Medium Businesses": "Doanh nghiệp vừa và nhỏ",
+  "Launch a professional, fast-loading website to stand out from the competition.": "Ra mắt trang web chuyên nghiệp, tải nhanh để nổi bật so với đối thủ cạnh tranh.",
+  "E-Commerce Platforms": "Nền tảng thương mại điện tử",
+  "Manage products, update promotions, and integrate payment systems with ease.": "Quản lý sản phẩm, cập nhật chương trình khuyến mãi và tích hợp hệ thống thanh toán dễ dàng.",
+  "Marketing Teams": "Nhóm tiếp thị",
+  "Effortlessly edit content, create campaigns, and track results without needing a developer.": "Chỉnh sửa nội dung, tạo chiến dịch và theo dõi kết quả dễ dàng mà không cần nhà phát triển.",
+  "Creative Agencies": "Các công ty sáng tạo",
+  "Deliver unique, scalable web experiences for your clients.": "Mang đến trải nghiệm web độc đáo, có thể mở rộng cho khách hàng của bạn.",
+  "Build a future-proof, SEO-optimized website to attract investors and customers.": "Xây dựng trang web được tối ưu hóa cho SEO, có khả năng thích ứng với tương lai để thu hút các nhà đầu tư và khách hàng.",
+  "Custom Solutions, Tailored to You": "Giải pháp tùy chỉnh, phù hợp với bạn",
+  "Every business is unique. Whether you need API integrations, dynamic dashboards, or custom data models, we’ll design a solution that fits your goals and budget.": "Mỗi doanh nghiệp đều có đặc điểm riêng. Cho dù bạn cần tích hợp API, bảng thông tin động hay mô hình dữ liệu tùy chỉnh, chúng tôi sẽ thiết kế giải pháp phù hợp với mục tiêu và ngân sách của bạn.",
+  "How It Works?": "Nó hoạt động thế nào?",
+  "Consultation & Planning": "Tư vấn & Lập kế hoạch",
+  "Discuss your goals, requirements, and budget.": "Thảo luận về mục tiêu, yêu cầu và ngân sách của bạn.",
+  "Design & Development": "Thiết kế & Phát triển",
+  "Create custom wireframes, layouts, and functionalities.": "Tạo khung lưới, bố cục và chức năng tùy chỉnh.",
+  "Testing & Launch": "Kiểm tra & Ra mắt",
+  "Ensure flawless performance across all devices.": "Đảm bảo hiệu suất hoàn hảo trên mọi thiết bị.",
+  "Post-Launch Support": "Hỗ trợ sau khi ra mắt",
+  "Regular updates, maintenance, and scaling support.": "Cập nhật thường xuyên, bảo trì và hỗ trợ mở rộng quy mô.",
+  "Ready to Elevate": "Sẵn sàng để nâng tầm",
+  "Your Website?": "Website của bạn?",
+  "Get a Custom Quote or Schedule a Demo Now to see how generative AI can transform your content creation and design!": "Nhận báo giá tùy chỉnh hoặc đặt lịch dùng thử ngay hôm nay để khám phá cách AI sáng tạo có thể thay đổi việc tạo nội dung và thiết kế của bạn!",
+  "Get a Custom Quote or Schedule a Demo Now to see how we can bring your vision to life!": "Nhận báo giá tùy chỉnh hoặc lên lịch trình demo ngay để xem chúng tôi có thể biến tầm nhìn của bạn thành hiện thực như thế nào!",
+  "Book FREE consultation now": "Book lịch tư vấn MIỄN PHÍ ngay",
+  "Supercharge your decision-making with cutting-edge marketing analytics solutions. Designed to help businesses track performance, understand customer behavior, and optimize campaigns, our tools bring clarity to your marketing strategy.": "Tăng cường khả năng ra quyết định của bạn bằng các giải pháp phân tích tiếp thị tiên tiến. Được thiết kế để giúp các doanh nghiệp theo dõi hiệu suất, hiểu hành vi của khách hàng và tối ưu hóa các chiến dịch, các công cụ của chúng tôi mang lại sự rõ ràng cho chiến lược tiếp thị của bạn.",
+  "Turn Data into": "Biến dữ liệu thành",
+  "Actionable Insights": "thông tin chi tiết hữu ích",
+  "Real-Time Data Tracking": "Theo dõi dữ liệu theo thời gian thực",
+  "Stay ahead with up-to-the-minute insights into campaign performance and customer engagement.": "Luôn đi đầu với thông tin chi tiết mới nhất về hiệu suất chiến dịch và mức độ tương tác của khách hàng.",
+  "Customizable Dashboards": "Bảng điều khiển có thể tùy chỉnh",
+  "Visualize the metrics that matter most to your business.": "Hình dung các số liệu quan trọng nhất đối với doanh nghiệp của bạn.",
+  "Seamless Integrations": "Tích hợp liền mạch",
+  "Connect with your existing CRM, ad platforms, and more for a unified view.": "Kết nối với CRM, nền tảng quảng cáo hiện tại của bạn và nhiều hơn nữa để có chế độ xem thống nhất.",
+  "AI-Driven Insights": "Thông tin chi tiết do AI thúc đẩy",
+  "Leverage machine learning to uncover trends and predict outcomes.": "Tận dụng máy học để khám phá xu hướng và dự đoán kết quả.",
+  "Maximize ROI with data-backed decisions tailored to your audience.": "Tối đa hóa ROI với các quyết định dựa trên dữ liệu được điều chỉnh theo đối tượng của bạn.",
+  "Track campaign performance, identify opportunities, and adjust strategies on the fly.": "Theo dõi hiệu suất chiến dịch, xác định cơ hội và điều chỉnh chiến lược ngay lập tức.",
+  "Understand customer journeys and optimize sales funnels.": "Hiểu hành trình của khách hàng và tối ưu hóa kênh bán hàng.",
+  "Deliver powerful insights to clients, adding measurable value to campaigns.": "Cung cấp thông tin chi tiết mạnh mẽ cho khách hàng, thêm giá trị có thể đo lường vào các chiến dịch.",
+  "Identify market trends and gain a competitive edge with actionable analytics.": "Xác định xu hướng thị trường và giành lợi thế cạnh tranh với phân tích có thể hành động.",
+  "Why Choose Our Marketing Analytics Solution?": "Tại sao nên chọn giải pháp phân tích tiếp thị của chúng tôi?",
+  "From API integrations and predictive analytics to fully customized dashboards, we build solutions designed to fit your unique business needs.": "Từ tích hợp API và phân tích dự đoán đến bảng thông tin tùy chỉnh hoàn toàn, chúng tôi xây dựng các giải pháp phù hợp với nhu cầu kinh doanh riêng của bạn.",
+  "Step": "Bước",
+  "Ready to": "Bạn đã sẵn sàng để",
+  "Transform Your Marketing?": "chuyển đổi chưa?",
+  "Get a Custom Quote or Schedule a Demo Now to see how data-driven insights can power your growth!": "Nhận báo giá tùy chỉnh hoặc lên lịch dùng thử ngay để xem thông tin chi tiết dựa trên dữ liệu có thể hỗ trợ sự phát triển của bạn như thế nào!",
+  "Blockchain Launch Solutions": "Giải pháp ra mắt Blockchain",
+  "Bring Your Token": "Đưa Token của bạn",
+  "to Life with Ease": "vào cuộc sống một cách dễ dàng",
+  "Simplify the process of launching your blockchain token with our end-to-end solutions. From secure payments to decentralized social integrations, we leverage platforms like Coinbase and Farcaster to help you create a seamless and scalable token ecosystem.": "Đơn giản hóa quy trình ra mắt token blockchain của bạn với các giải pháp toàn diện của chúng tôi. Từ thanh toán an toàn đến tích hợp xã hội phi tập trung, chúng tôi tận dụng các nền tảng như Coinbase và Farcaster để giúp bạn tạo ra một hệ sinh thái token liền mạch và có thể mở rộng.",
+  "Secure Payments with Coinbase": "Thanh toán an toàn với Coinbase",
+  "Accept crypto payments effortlessly with robust on-chain solutions from Coinbase.": "Chấp nhận thanh toán bằng tiền điện tử dễ dàng với các giải pháp mạnh mẽ trên chuỗi từ Coinbase.",
+  "Decentralized Social Integration": "Tích hợp xã hội phi tập trung",
+  "Leverage Farcaster to build community-driven engagement and interactions.": "Tận dụng Farcaster để xây dựng sự tham gia và tương tác do cộng đồng thúc đẩy.",
+  "Scalable Infrastructure": "Cơ sở hạ tầng có thể mở rộng",
+  "Ensure your token is ready for mass adoption with future-proof blockchain solutions.": "Đảm bảo mã thông báo của bạn sẵn sàng để áp dụng rộng rãi với các giải pháp blockchain có khả năng chống chọi với tương lai.",
+  "Custom Smart Contracts": "Hợp đồng thông minh tùy chỉnh",
+  "Tailored to meet your specific needs, ensuring flexibility and security.": "Được thiết kế riêng để đáp ứng nhu cầu cụ thể của bạn, đảm bảo tính linh hoạt và bảo mật.",
+  "Why Choose Our Blockchain Launch Services?": "Tại sao chọn Dịch vụ triển khai Blockchain của chúng tôi?",
+  "Startups & Entrepreneurs": "Khởi nghiệp & Doanh nhân",
+  "Bring your innovative token ideas to life and establish a strong market presence.": "Biến ý tưởng token sáng tạo của bạn thành hiện thực và tạo dựng sự hiện diện mạnh mẽ trên thị trường.",
+  "DeFi Platforms": "Nền tảng DeFi",
+  "Launch secure and scalable financial products powered by blockchain technology.": "Ra mắt các sản phẩm tài chính an toàn và có khả năng mở rộng được hỗ trợ bởi công nghệ blockchain.",
+  "NFT Projects": "Dự án NFT",
+  "Tokenize assets and integrate them into your ecosystem effortlessly.": "Mã hóa tài sản và tích hợp chúng vào hệ sinh thái của bạn một cách dễ dàng.",
+  "Communities & DAOs": "Cộng đồng & DAO",
+  "Empower members with decentralized tools and governance mechanisms.": "Trao quyền cho các thành viên bằng các công cụ phi tập trung và cơ chế quản trị.",
+  "Enterprises": "Doanh nghiệp",
+  "Explore tokenized solutions for supply chain, loyalty programs, and more.": "Khám phá các giải pháp token hóa cho chuỗi cung ứng, chương trình khách hàng thân thiết, v.v.",
+  "Whether you need payment integrations, decentralized social tools, or token-specific smart contracts, we’ll design a solution that fits your vision and goals.": "Cho dù bạn cần tích hợp thanh toán, công cụ xã hội phi tập trung hay hợp đồng thông minh dành riêng cho mã thông báo, chúng tôi sẽ thiết kế giải pháp phù hợp với tầm nhìn và mục tiêu của bạn.",
+  "Ready to Launch": "Sẵn sàng để ra mắt",
+  "Your Token?": "Token của bạn?",
+  "Get a Custom Quote or Schedule a Demo Now to see how we can help you make your blockchain project a success!": "Nhận báo giá tùy chỉnh hoặc lên lịch demo ngay bây giờ để xem cách chúng tôi có thể giúp bạn biến dự án blockchain của mình thành công!",
+  "Generative AI Solutions": "Giải pháp AI sáng tạo",
+  "Unlock Creativity and Efficiency": "Mở khóa sự sáng tạo và hiệu quả",
+  "with Customized AI": "với AI tùy chỉnh",
+  "Custom AI Fine-Tuning": "Tinh chỉnh AI tùy chỉnh",
+  "Train models on your unique data for highly relevant text and media generation.": "Huấn luyện các mô hình trên dữ liệu duy nhất của bạn để tạo văn bản và phương tiện có liên quan cao.",
+  "Diverse Content Capabilities": "Khả năng nội dung đa dạng",
+  "Generate blogs, social media posts, product descriptions, or stunning visuals like logos and banners.": "Tạo blog, bài đăng trên mạng xã hội, mô tả sản phẩm hoặc hình ảnh tuyệt đẹp như logo và biểu ngữ.",
+  "Efficient & Scalable": "Hiệu quả và có thể mở rộng",
+  "Save time and reduce costs with AI that creates high-quality content at scale.": "Tiết kiệm thời gian và giảm chi phí với AI tạo ra nội dung chất lượng cao ở quy mô lớn.",
+  "Integrated Workflows": "Quy trình làm việc tích hợp",
+  "Seamlessly integrate AI tools into your existing platforms for effortless productivity.": "Tích hợp liền mạch các công cụ AI vào nền tảng hiện có của bạn để có năng suất dễ dàng.",
+  "Brand Consistency": "Sự nhất quán của thương hiệu",
+  "Ensure every piece of generated content aligns with your brand’s voice and style.": "Đảm bảo mọi nội dung được tạo ra đều phù hợp với giọng điệu và phong cách của thương hiệu bạn.",
+  "Scale content production while maintaining high quality for blogs, emails, and ads.": "Mở rộng quy mô sản xuất nội dung trong khi vẫn duy trì chất lượng cao cho blog, email và quảng cáo.",
+  "Enhance design workflows with AI-assisted logo, banner, and social media post creation.": "Nâng cao quy trình thiết kế với logo, biểu ngữ và bài đăng trên mạng xã hội được hỗ trợ bởi AI.",
+  "E-Commerce Businesses": "Doanh nghiệp thương mại điện tử",
+  "Automate product descriptions, visual assets, and personalized recommendations.": "Tự động hóa mô tả sản phẩm, nội dung trực quan và đề xuất được cá nhân hóa.",
+  "Startups & Innovators": "Khởi nghiệp & Nhà đổi mới",
+  "Leverage cutting-edge AI for rapid content creation to attract customers and investors.": "Tận dụng AI tiên tiến để tạo nội dung nhanh chóng nhằm thu hút khách hàng và nhà đầu tư.",
+  "Educators & Publishers": "Nhà giáo dục & Nhà xuất bản",
+  "Generate high-quality learning materials, summaries, and visuals effortlessly.": "Tạo tài liệu học tập, tóm tắt và hình ảnh chất lượng cao một cách dễ dàng.",
+  "Ready to Supercharge": "Sẵn sàng để tăng tốc",
+  "Your Creativity?": "Sáng tạo của bạn?",
+  "Revolutionize content creation and design with tailored generative AI solutions. From crafting compelling blogs to designing unique logos, we deliver cutting-edge tools that amplify your creativity and streamline workflows.": "Cách mạng hóa việc tạo và thiết kế nội dung với các giải pháp AI tạo ra được thiết kế riêng. Từ việc tạo ra các blog hấp dẫn đến thiết kế logo độc đáo, chúng tôi cung cấp các công cụ tiên tiến giúp khuếch đại khả năng sáng tạo của bạn và hợp lý hóa quy trình làm việc.",
+  "Why Choose Our Generative AI Solution?": "Tại sao nên chọn giải pháp AI tạo sinh của chúng tôi?",
+  "Whether you need text generation fine-tuned for your industry or creative design tools powered by AI, we’ll develop a solution customized to your specific requirements.": "Cho dù bạn cần công cụ tạo văn bản phù hợp với ngành của mình hay công cụ thiết kế sáng tạo được hỗ trợ bởi AI, chúng tôi sẽ phát triển giải pháp phù hợp với yêu cầu cụ thể của bạn.",
+  "Let's Get to Work Together": "Bắt đầu ngay hôm nay",
+  "loadingCalendlyMessage": "Chờ một chút nhé, chúng tôi đang hiển thị các lựa chọn đặt lịch.",
+  "payment": {
+    "status": {
+      "success": {
+        "title": "Thanh toán thành công",
+        "message": "Thanh toán của bạn đã được thực hiện thành công. 🎉 Cảm ơn bạn đã đặt hàng!"
+      },
+      "fail": {
+        "title": "Thanh toán thất bại",
+        "message": "Ôi! Thanh toán không thành công. Vui lòng thử lại hoặc liên hệ hỗ trợ."
+      }
+    }
+  },
+  "pricing": {
+    "free": {
+      "title": "Miễn phí",
+      "description": "Hỏi đáp không giới hạn và nhiều hơn nữa với gói miễn phí của chúng tôi",
+      "price": "Miễn phí",
+      "price_unit": "cho tất cả người dùng",
+      "cta": "Dùng thử miễn phí",
+      "subscribe": "Đăng ký",
+      "benefits": ["Không giới hạn hỏi đáp cơ bản", "2 request dùng thử", "Hỗ trợ qua Email"]
+    },
+    "individual": {
+      "title": "Gói cá nhân/nhóm nhỏ",
+      "description": "Phù hợp cho cá nhân hoặc nhóm nhỏ (dưới 20 người dùng).",
+      "price": "$50 USD/tháng",
+      "price_unit": "mỗi người dùng",
+      "subscribe": "Đăng ký",
+      "benefits": ["5 yêu cầu mỗi ngày", "Hỗ trợ onboarding", "Cập nhật và cải tiến thường xuyên", "Hỗ trợ qua email"],
+      "all_free_features": "Tất cả tính năng của gói miễn phí"
+    },
+    "enterprise": {
+      "title": "Gói doanh nghiệp",
+      "description": "Tùy chỉnh cho các nhóm lớn và tổ chức",
+      "price": "Liên hệ với chúng tôi",
+      "price_unit": "để nhận báo giá riêng",
+      "cta": "Nhận báo giá tùy chỉnh",
+      "benefits": ["Hỗ trợ và xử lý sự cố ưu tiên", "Onboarding và đào tạo tùy chỉnh", "Giá linh hoạt cho nhóm lớn"],
+      "all_individual_features": "Bao gồm tất cả tính năng của gói cá nhân"
+    }
+  },
+  "dashboard": {
+    "students": "Học viên",
+    "requests": "Yêu cầu",
+    "student_list": "Danh sách học viên",
+    "request_list": "Danh sách yêu cầu",
+    "add_student": "Thêm học viên",
+    "student_information": "Thông tin học viên",
+    "name": "Tên",
+    "email": "Email",
+    "enrollment_date": "Ngày tham gia",
+    "status": "Trạng thái",
+    "actions": "Thao tác",
+    "accept": "Chấp nhận",
+    "reject": "Từ chối",
+    "ban_student": "Cấm học viên",
+    "unban_student": "Bỏ cấm",
+    "view_details": "Xem chi tiết"
+  },
+  "student": {
+    "add_student_title": "Thêm học viên",
+    "add_student_description": "Nhập địa chỉ email của học viên mà bạn muốn mời vào khóa học này. Bạn có thể nhập nhiều email cùng lúc.",
+    "add_student_example": "Ví dụ: anh@gmail.com, binh@congty.com",
+    "add_success": "Thêm học viên thành công",
+    "add_error": "Có lỗi xảy ra, vui lòng thử lại",
+    "email_not_exist": "Email học viên không tồn tại",
+    "already_enrolled": "Học viên đã được đăng ký",
+    "ban_success": "Học viên đã bị cấm học",
+    "unban_success": "Học viên đã được gỡ cấm học",
+    "load_students_error": "Lỗi khi tải danh sách học viên",
+    "load_requests_error": "Lỗi khi tải danh sách yêu cầu",
+    "load_student_info_error": "Lỗi khi tải thông tin học viên",
+    "no_students": "Chưa có học viên nào tham gia khóa học",
+    "no_requests": "Chưa có yêu cầu tham gia khóa học",
+    "accept_success": "Thêm học viên thành công"
+  },
+  "status": {
+    "active": "Hoạt động",
+    "completed": "Hoàn thành",
+    "dropped": "Bỏ học",
+    "pending": "Chờ duyệt",
+    "rejected": "Từ chối"
+  },
+  "table": {
+    "name": "Tên",
+    "email": "Email",
+    "enrollment_date": "Ngày tham gia",
+    "status": "Trạng thái",
+    "actions": "Thao tác"
+  },
+  "buttons": {
+    "add": "Thêm",
+    "accept": "Chấp nhận",
+    "reject": "Từ chối",
+    "ban": "Cấm",
+    "unban": "Bỏ cấm",
+    "view_details": "Xem chi tiết",
+    "close": "Đóng",
+    "save": "Lưu",
+    "cancel": "Hủy"
+  },
+  "messages": {
+    "loading": "Đang tải...",
+    "error": "Có lỗi xảy ra, vui lòng thử lại",
+    "success": "Thao tác hoàn thành thành công",
+    "confirm": "Bạn có chắc chắn?",
+    "no_data": "Không có dữ liệu"
+  },
+  "header": {
+    "login": "Đăng nhập",
+    "connect_gemini": "Kết nối Gemini",
+    "profile": "Hồ sơ",
+    "user": "Người dùng",
+    "change_language": "Thay đổi ngôn ngữ",
+    "vietnamese": "Tiếng Việt",
+    "english": "English"
+  },
+  "popup": {
+    "connect_gemini_title": "Kết nối với Gemini",
+    "connect_gemini_description": "Kết nối tài khoản của bạn với Gemini để sử dụng các tính năng AI và trải nghiệm học tập nâng cao.",
+    "cancel": "Hủy",
+    "connect_gemini": "Kết nối Gemini"
+  },
+  "auth": {
+    "sign_in_with_google": "Đăng nhập bằng Google",
+    "continue_with_google": "Tiếp tục với Google",
+    "welcome_back": "Chào mừng trở lại! Đăng nhập an toàn với Google",
+    "terms_privacy": "Bằng cách tiếp tục, bạn đồng ý với Điều khoản Dịch vụ và Chính sách Bảo mật của chúng tôi."
+  },
+  "login": {
+    "welcome_back": "Chào mừng trở lại",
+    "sign_in_google": "Đăng nhập an toàn với Google",
+    "terms_privacy": "Bằng cách tiếp tục, bạn đồng ý với Điều khoản Dịch vụ và Chính sách Bảo mật của chúng tôi."
+  },
+  "sidebar": {
+    "courses": "Khóa học",
+    "new_chat": "Cuộc trò chuyện mới",
+    "chat": "Trò chuyện",
+    "files": "Tệp",
+    "open_sidebar": "Mở sidebar",
+    "collapse_sidebar": "Thu gọn sidebar",
+    "delete_conversation": "Xóa cuộc trò chuyện",
+    "no_conversations": "Chưa có cuộc trò chuyện nào.",
+    "deleting_conversation": "Đang xoá cuộc trò chuyện...",
+    "delete_conversation_failed": "Xoá cuộc trò chuyện thất bại.",
+    "conversation_deleted": "Đã xoá cuộc trò chuyện.",
+    "confirm_delete_conversation": "Bạn có chắc chắn muốn xoá cuộc trò chuyện này?",
+    "empty_folder": "Thư mục trống",
+    "loading": "Đang tải...",
+    "error_loading_files": "Lỗi khi tải tệp",
+    "upload_file": "Tải lên tệp",
+    "upload_file_to_folder": "Tải lên tệp vào thư mục này"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "language": "Language",
+  "welcome": "Welcome to LMS Student",
+  "start_now": "Start now",
+
+  "ai_assistant_introduction": "A place to learn online, simple and effective.",
+  "and": "and",
+  "actions": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "preview": "Preview",
+    "next": "Next",
+    "back": "Back",
+    "complete": "Complete",
+    "view_all": "View all",
+    "view_detail": "View detail",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "create": "Create now",
+    "retry": "Retry"
+  },
+  "sidebar": {
+    "courses": "Courses"
+  },
+  "popup": {
+    "connect_gemini_title": "Connect to Gemini",
+    "connect_gemini_description": "Connect your account to Gemini to enable AI-powered features and enhanced learning experiences.",
+    "cancel": "Cancel",
+    "connect_gemini": "Connect Gemini"
+  },
+  "form": {
+    "title": "Title",
+    "content": "Content",
+    "description": "Description",
+    "author": "Author",
+    "duration": "Duration",
+    "level": "Level",
+    "tags": "Tags",
+    "name": "Name",
+    "status": "Status",
+    "operation": "Operation",
+    "input_placeholder": "Input content here...",
+    "select_file": "You can drag and drop files here",
+    "course": "Course",
+    "drop_here": "Drop files here"
+  },
+  "navigation": {
+    "overview": "Overview",
+    "setting": "Setting",
+    "profile": "Profile"
+  },
+  "table": {
+    "joined_date": "Joined date"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "forgot_password": "Forgot password",
+    "login_description": "Please enter your email and password to login",
+    "password": "Password",
+    "input_password": "Enter password",
+    "confirm_password": "Confirm password",
+    "input_confirm_password": "Confirm your password",
+    "dont_have_account": "Don't have an account?",
+    "already_have_account": "Already have an account?",
+    "full_name": "Full name",
+    "input_full_name": "Enter your full name",
+    "register_description": "Please fill in the details to create a new account",
+    "agree_to": "I agree to the",
+    "terms_conditions": "Terms and Conditions",
+    "privacy_policy": "Privacy Policy",
+    "reset_password": "Reset Password",
+    "reset_password_description": "Please enter your email to receive a password reset link",
+    "redirect_to_login": "Redirect to login",
+    "reset_link_sent": "A password reset link has been sent to your email",
+    "reset_password_success": "Your password has been successfully reset. You can now log in with your new password.",
+    "new_password": "New password",
+    "input_new_password": "Enter new password",
+    "confirm_new_password": "Confirm new password",
+    "input_confirm_new_password": "Confirm your new password",
+    "change_password": "Change Password"
+  },
+  "landing": {
+    "title": "Introducing LMS AI",
+    "desc": "An assistant that quickly builds LMS assets: syllabus, lessons, quizzes/assignments and class configuration. Ask anything.",
+    "placeholder": "Ask anything about LMS…",
+    "hint": "Press Enter to send • Shift + Enter for newline • You can attach file",
+    "exportTitle": "Export draft from conversation",
+    "exportAria": "Export course",
+    "sendAria": "Send",
+    "attachTitle": "Choose attachments",
+    "loading": "Analyzing…",
+    "error": "Sorry, something went wrong.",
+    "suggestions": [
+      "Create a syllabus for Advanced React",
+      "Generate 10 quiz questions on HTTP & REST",
+      "Suggest an assignment workflow",
+      "Write a landing page for an AI course"
+    ],
+    "mode": {
+      "normal": "Chat",
+      "generate": "Generate"
+    },
+    "connectGemini": {
+      "title": "Connect Gemini",
+      "connect_desc": "Confirm to allow the system to connect with Gemini for advanced course creation and responses.",
+      "disconnect_desc": "Are you sure you want to disconnect from Gemini? Some AI features may be limited.",
+      "connect": "Connect",
+      "disconnect": "Disconnect",
+      "connected": "Connected to Gemini"
+    }
+  },
+  "chat": {
+    "ai_pending_message": {
+      "step_1": "Processing request",
+      "step_2": "Analyzing request",
+      "step_3": "Preparing content"
+    }
+  },
+  "toast": {
+    "update": {
+      "success": "Update successful",
+      "error": "Error updating! Please try again later",
+      "limit_day": "Access duration must be between 30 and 90 days."
+    },
+    "delete": {
+      "success": "Delete successful",
+      "error": "Error deleting! Please try again later",
+      "course-error": "Can not delete course with enrolled users!"
+    },
+    "create": {
+      "success": "Create successful",
+      "error": "Error creating! Please try again later"
+    },
+    "send": {
+      "success": "Send successful",
+      "error": "Error sending! Please try again later"
+    },
+    "save": {
+      "success": "Save successful",
+      "error": "Error saving! Please try again later"
+    },
+    "upload": {
+      "limit": "File size exceeds limit! Please select a file less than 10MB",
+      "success": "Upload successful",
+      "error": "Error uploading! Please try again later"
+    },
+    "request": {
+      "success": "Request sent successfully",
+      "error": "Error sending request! Please try again later"
+    }
+  },
+  "day_of_week": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "assistant": {
+    "hello": "Hello! I can help you with anything.",
+    "assistant_desc": "I am always ready to help you.",
+    "placeholder": "Ask anything about LMS…"
+  }
+}

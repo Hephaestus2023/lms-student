@@ -1,0 +1,21 @@
+{
+  "companyFullName": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VÀ TƯ VẤN HEPHAESTUS",
+  "sections": {
+    "company": "Công ty",
+    "contact": "Liên hệ",
+    "address": "Địa chỉ",
+    "followUs": "Theo dõi chúng tôi"
+  },
+  "links": {
+    "privacyPolicy": "Chính sách bảo mật",
+    "termsOfUse": "Điều khoản sử dụng"
+  },
+  "contact": {
+    "hotline": "Hotline",
+    "email": "Email"
+  },
+  "address": {
+    "headquarters": "Trụ sở chính: 51/20 Đường Lê Văn Miến, Phường Thảo Điền, Thành phố Thủ Đức, TP. Hồ Chí Minh, Việt Nam",
+    "usaOffice": "Văn phòng USA: 1111B S Governors Ave, #25518, Dover, DE 19904, USA"
+  }
+}

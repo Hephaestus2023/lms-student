@@ -1,0 +1,21 @@
+{
+  "companyFullName": "HEPHAESTUS CONSULTING AND TECHNOLOGY JOINT STOCK COMPANY",
+  "sections": {
+    "company": "Company",
+    "contact": "Contact us",
+    "address": "Address",
+    "followUs": "Follow us on"
+  },
+  "links": {
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use"
+  },
+  "contact": {
+    "hotline": "Hotline",
+    "email": "Email"
+  },
+  "address": {
+    "headquarters": "Headquarters: 51/20 Le Van Mien Street, Thao Dien Ward, Thu Duc City, Ho Chi Minh City, Vietnam",
+    "usaOffice": "USA Office: 1111B S Governors Ave, #25518, Dover, DE 19904, USA"
+  }
+}

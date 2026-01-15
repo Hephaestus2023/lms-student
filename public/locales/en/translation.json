@@ -1,0 +1,388 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "solutions": "Solutions"
+  },
+  "testimonial": {
+    "clientDmitriiVasiukov": "We brought Hephaestus Tech on board to overhaul our data analysis, and their AI solutions delivered beyond expectations. Processing times dropped significantly, and the insights we’re getting now are sharper and more actionable. It’s given our team a competitive edge in making faster, smarter decisions.",
+    "clientRonGriffin": "Hephaestus Tech stepped in with strategies that transformed how we develop. Our team’s productivity has spiked—code quality’s up, and we’re pushing out innovations at a pace we couldn’t before. Their approach just clicked with our goals.",
+    "clientAaqibSali": "Integrating their AI tools into our workflows has been a game-changer. Projects that used to drag are now streamlined, and our clients have noticed the uptick in quality and speed. It’s practical tech that makes a real difference.",
+    "clientThuHangDo": "We tapped their AI expertise for our marketing campaigns, and the results have been impressive. Customer engagement is climbing, and we’re hitting our targets with sharper, data-driven strategies. It’s effective without being complicated.",
+    "clientHaNganNgo": "Our evaluation process used to be time-intensive, but their tools changed that. We’re now processing more qualifications with higher accuracy and less effort. It’s straightforward, reliable, and lets us focus on what matters.",
+    "clientNguyenHaiAnh": "Their AI brought a fresh spark to our design team. It’s not just about efficiency—it’s like having a creative partner that keeps the ideas flowing. We’ve turned around projects faster and with a level of originality we didn’t expect."
+  },
+  "AI for Education": "AI for Education",
+  "AI for Digital Marketing": "AI for Digital Marketing",
+  "AI for Architect Engineering": "AI for Architect Engineering",
+  "Book a Free Consultation": "Book a Free Consultation",
+  "Scroll down to learn more": "Scroll down to learn more",
+  "headline": "Driving Business Forward with Smart Marketing & Digital Solutions",
+  "subheadline": "Specializes in providing cutting-edge marketing technology and digital transformation solutions.",
+  "who_we_are": "Who We Are",
+  "vision": {
+    "title": "Vision",
+    "description": "To become the leading provider in driving digital transformation and optimizing business performance."
+  },
+  "founded": "HEPHAESTUS TECH is founded.",
+  "employees": "Employees",
+  "clients": "Happy clients",
+  "offices": "Offices around the world",
+  "mission": {
+    "title": "Mission",
+    "point1": "Connect businesses with customers through modern D2C (Direct-to-Consumer) technology.",
+    "point2": "Deliver cost-effective AI solutions with maximum efficiency.",
+    "point3": "Create sustainable value for every partner."
+  },
+  "welcome": {
+    "heading_line1": "Message from the",
+    "heading_line2": "Founders - DUONG NGO",
+    "typing_message": "At <company>Hephaestus Tech</company>, we believe that <quote>AI is not here to replace people — it's here to empower them</quote>. Our mission is simple: help companies in architecture, engineering, and construction <ai>unlock the full potential of artificial intelligence</ai> to transform the way they work — not in the future, but today."
+  },
+
+  "services_heading": "Our Services",
+  "services": [
+    {
+      "title": "Digital Transformation in Marketing",
+      "description": "Revolutionize your brand with smart, tech-driven marketing strategies."
+    },
+    {
+      "title": "Data Analysis and Performance Optimization",
+      "description": "Unlock insights and maximize ROI through real-time data and analytics."
+    },
+    {
+      "title": "E-commerce Development",
+      "description": "Build seamless, scalable online stores that drive sales and delight customers."
+    },
+    {
+      "title": "In-house CRM, ERP, and SaaS System Development",
+      "description": "Custom systems to streamline operations and support growth."
+    },
+    {
+      "title": "AI, Cloud, and Data Analytics Applications",
+      "description": "Empower your business with intelligent, cloud-based solutions and analytics."
+    }
+  ],
+  "howWeWork": {
+    "title": "How We Work",
+    "steps": {
+      "consultation": {
+        "title": "Consultation",
+        "content": "This phase involves understanding business needs, assessing current processes, and identifying challenges. Experts provide recommendations based on industry best practices to define clear goals and success criteria."
+      },
+      "planning": {
+        "title": "Planning",
+        "content": "A strategic roadmap is created with defined milestones, resource allocation, and key performance indicators (KPIs). Risk management and compliance measures are established to ensure smooth execution."
+      },
+      "implementation": {
+        "title": "Implementation",
+        "content": "Solutions are deployed and integrated, followed by system testing and employee training. Continuous monitoring ensures efficiency, allowing for quick adjustments when needed."
+      },
+      "optimization": {
+        "title": "Optimization",
+        "content": "Regular performance reviews help refine processes and adapt to market changes. Feedback from users and stakeholders ensures continuous improvement for long-term success."
+      }
+    }
+  },
+  "listCaseProject": {
+    "title": "Recent Projects"
+  },
+  "hearFromOurClients": {
+    "title": "Hear from Our Clients"
+  },
+  "Boost your creativity with AI solutions": "Boost your creativity with AI solutions",
+  "Contact us": "Contact us",
+  "Email us at": "Email us at",
+  "readLess": "Read less",
+  "readMore": "Read more",
+  "readStory": "Read Story",
+
+  "case": {
+    "cyber-vault": {
+      "title": "Cyber Vault",
+      "type": "AI Agent for Digital Asset Management",
+      "desc": {
+        "1": "Developed an AI-powered digital asset management system for efficient investment.",
+        "2": "Integrated machine learning algorithms for automatic analysis of crypto assets.",
+        "3": "Included an intelligent investment agent which constructs investment portfolios based on users' risk profiles."
+      }
+    },
+    "my-check": {
+      "title": "My Check",
+      "type": "AI Integration for Background Check & Validations",
+      "desc": {
+        "1": "Integrated AI into background check and validation services for enhanced trust and efficiency.",
+        "2": "Automated the verification process with precise data cross-referencing from multiple sources.",
+        "3": "Accelerated credential confirmation, reducing errors and decision-making time.",
+        "4": "Set a new industry standard for reliable and fast validation services."
+      }
+    },
+    "archivina": {
+      "title": "Archivina",
+      "type": "AI Agent for Architecture Engineering",
+      "desc": {
+        "1": "Developed an AI agent to automate tasks in architecture and engineering.",
+        "2": "Automated design generation and structural integrity simulation for precision.",
+        "3": "Optimized design alternatives based on input parameters (e.g., budget, sustainability goals)."
+      }
+    },
+    "icls-tech": {
+      "title": "ICLS Tech",
+      "type": "AI Agent for Education",
+      "desc": {
+        "1": "Created an AI-powered learning management system (LMS) to personalize education.",
+        "2": "Tailored learning paths for students based on performance data analysis.",
+        "3": "Automated grading and real-time feedback to reduce administrative tasks for educators.",
+        "4": "Enhanced learning outcomes and supported impactful instruction in educational institutions."
+      }
+    }
+  },
+  "home": {
+    "ourService": {
+      "title": "Explore Our Services In",
+      "itemTitle": {
+        "1": "Web App Development",
+        "2": "AWS Cloud Computing",
+        "3": "Digital Transformation",
+        "4": "Fintech Software Development"
+      },
+      "itemDescription": {
+        "1": "Derisk  your vision and benefit from our web development expertise.",
+        "2": "Our goal is to help you drive agility growth through a reliable and scalable AWS solution.",
+        "3": "Build competitive advantage & achieve market leadership by implementing strategic technology that equips your business for the future.",
+        "4": "Our goal is to provide accessible, secure, and advanced FinTech solutions that empower you."
+      }
+    },
+    "banner": {
+      "title": "The AI-Powered Digital Enablement & Product Development Company",
+      "description": "Trusted solution provider for Web, FinTech, AI/ML, and more."
+    },
+    "drivenApproach": {
+      "title": "A Success Driven Approach",
+      "subTitle": {
+        "0": "The Vision",
+        "1": "Discovery and Strategy",
+        "2": "Achieving Optimal End Goal",
+        "3": "Development and Testing",
+        "4": "Building for Growth"
+      },
+      "content": {
+        "0": "Successful products are never made alone. We work as one team with our partners to proudly create products that people will love.",
+        "1": "No successful product is created without proper research. We dig into both the competitive and the technological landscape to ensure your app is cutting-edge on every front.",
+        "2": "Our team collaborates and designs user journeys and wireframes to develop an unrivaled view of the user experience. We all win when a seamless UX intersects with a richly designed user experience.",
+        "3": "With full-stack development expertise, our team is as robust as they are talented. We are continuously testing throughout the project’s development phase to ensure that only the highest quality is delivered for your final product.",
+        "4": "Launching your project is a huge milestone, but there’s still proof-in-the-pudding to maximize growth. We’re here to support your app post-release with maintenance and improvement so that the number of happy users continues to grow."
+      }
+    },
+    "offerBanner": {
+      "title": "Explore What We Offer"
+    },
+    "expertise": {
+      "title": "Our Expertise",
+      "items": {
+        "subTitle": {
+          "0": "AI Solutions",
+          "1": "Data Analytics + Business Intelligence",
+          "2": "Cloud",
+          "3": "Digital Transformation"
+        },
+        "content": {
+          "0": "We give you a competitive advantage by harnessing AI for automation and process improvement gains to drive total value.",
+          "1": "We help you define clear business goals, build and integrate data points to drive and grow your bottom line.",
+          "2": "We can help you build from the ground up or apply best practices to optimize your existing cloud infrastructure or pipeline.",
+          "3": "We assist businesses in adopting digital technologies to improve efficiency and enhance customer experiences."
+        }
+      }
+    }
+  },
+  "Web Development": "Web Development",
+  "Marketing Analytics": "Marketing Analytics",
+  "Fintech": "Fintech",
+  "AI Integrations": "AI Integrations",
+  "More Options": "More Options",
+  "Learn what Hephaestus can do for you…": "Learn what Hephaestus can do for you…",
+  "I want to": "I want to",
+  "Drive efficiency with software and automation to make smarter and faster decisions.": "Drive efficiency with software and automation to make smarter and faster decisions.",
+  "Create a differentiator with automating our playbook to increase my company’s valuation.": "Create a differentiator with automating our playbook to increase my company’s valuation.",
+  "Create multiple touchpoints and automate our processes.": "Create multiple touchpoints and automate our processes.",
+  "Fuel growth by creating a platform with subscription, productized services, eCommerce, and marketplace.": "Fuel growth by creating a platform with subscription, productized services, eCommerce, and marketplace.",
+  "Utilize AI technology and RPA to help automate our processes.": "Utilize AI technology and RPA to help automate our processes.",
+  "Increase our efficiency by automating systems that don’t communicate with each other.": "Increase our efficiency by automating systems that don’t communicate with each other.",
+  "Utilize analytics to drive customer feedback and success KPIs to improve our processes.": "Utilize analytics to drive customer feedback and success KPIs to improve our processes.",
+  "Modernize our legacy platform with modern stack and user experience.": "Modernize our legacy platform with modern stack and user experience.",
+  "Build a robust software platform with databases, cloud architecture, and security.": "Build a robust software platform with databases, cloud architecture, and security.",
+  "Use a modern data stack to implement data lake and reporting.": "Use a modern data stack to implement data lake and reporting.",
+  "Bring AI, automation, and identify management into our business.": "Bring AI, automation, and identify management into our business.",
+  "Automate all my gaps in the sales and marketing process with RPA and AI.": "Automate all my gaps in the sales and marketing process with RPA and AI.",
+  "Create a differentiator by building a custom CRM for our business.": "Create a differentiator by building a custom CRM for our business.",
+  "Create a modern website and chatbot to drive higher conversion and impact.": "Create a modern website and chatbot to drive higher conversion and impact.",
+  "Scrape data and build a marketing workflow to better leverage my data on my marketing campaigns.": "Scrape data and build a marketing workflow to better leverage my data on my marketing campaigns.",
+  "Business Leader": "Business Leader",
+  "Operations Leader": "Operations Leader",
+  "Technology Leader": "Technology Leader",
+  "Sales Leader": "Sales Leader",
+  "Services": "Services",
+  "More Detail on Our Services": "More Detail on Our Services",
+  "Leveraging technology for your business growth.": "Leveraging technology for your business growth.",
+  "Let's Get to Work Together": "Let's Get to Work Together",
+  "loadingCalendlyMessage": "Give us a moment to bring up your booking options.",
+  "payment": {
+    "status": {
+      "success": {
+        "title": "Payment Successful",
+        "message": "Your payment was successful. 🎉 Thank you for your order!"
+      },
+      "fail": {
+        "title": "Payment Failed",
+        "message": "Oops! Payment failed. Please try again or contact support."
+      }
+    }
+  },
+  "pricing": {
+    "free": {
+      "title": "Free",
+      "description": "Unlimited basic Q&A and more with our free plan.",
+      "price": "Free",
+      "price_unit": "for all users",
+      "cta": "Try for Free",
+      "subscribe": "Subscribe",
+      "benefits": ["Unlimited basic Q&A", "2 trial requests", "Email support"]
+    },
+    "individual": {
+      "title": "Individual/Team License",
+      "description": "Ideal for single users or small teams (less than 20 users).",
+      "price": "$50 USD/month",
+      "price_unit": "per user",
+      "subscribe": "Subscribe",
+      "benefits": ["5 requests per day", "Onboarding assistance", "Regular updates and improvements", "Email support"],
+      "all_free_features": "All features of the Free license"
+    },
+    "enterprise": {
+      "title": "Enterprise License",
+      "description": "Tailored for larger teams and organizations",
+      "price": "Contact us",
+      "price_unit": "for a custom quote",
+      "cta": "Get a Custom Quote",
+      "benefits": [
+        "Priority support and troubleshooting",
+        "Customized onboarding and training",
+        "Scalable pricing for larger teams"
+      ],
+      "all_individual_features": "All features of the Individual license"
+    }
+  },
+  "dashboard": {
+    "students": "Students",
+    "requests": "Requests",
+    "student_list": "Student List",
+    "request_list": "Request List",
+    "add_student": "Add Student",
+    "student_information": "Student Information",
+    "name": "Name",
+    "email": "Email",
+    "enrollment_date": "Enrollment Date",
+    "status": "Status",
+    "actions": "Actions",
+    "accept": "Accept",
+    "reject": "Reject",
+    "ban_student": "Ban Student",
+    "unban_student": "Unban Student",
+    "view_details": "View Details"
+  },
+  "student": {
+    "add_student_title": "Add Student",
+    "add_student_description": "Enter the email addresses of students you want to invite to this course. You can enter multiple emails at once.",
+    "add_student_example": "Example: john@gmail.com, jane@company.com",
+    "add_success": "Student added successfully",
+    "add_error": "An error occurred, please try again",
+    "email_not_exist": "Student email does not exist",
+    "already_enrolled": "Student is already enrolled",
+    "ban_success": "Student has been banned",
+    "unban_success": "Student has been unbanned",
+    "load_students_error": "Error loading student list",
+    "load_requests_error": "Error loading request list",
+    "load_student_info_error": "Error loading student information",
+    "no_students": "No students enrolled in this course",
+    "no_requests": "No enrollment requests",
+    "accept_success": "Student added successfully"
+  },
+  "status": {
+    "active": "Active",
+    "completed": "Completed",
+    "dropped": "Dropped",
+    "pending": "Pending",
+    "rejected": "Rejected"
+  },
+  "table": {
+    "name": "Name",
+    "email": "Email",
+    "enrollment_date": "Enrollment Date",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "buttons": {
+    "add": "Add",
+    "accept": "Accept",
+    "reject": "Reject",
+    "ban": "Ban",
+    "unban": "Unban",
+    "view_details": "View Details",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "messages": {
+    "loading": "Loading...",
+    "error": "An error occurred, please try again",
+    "success": "Operation completed successfully",
+    "confirm": "Are you sure?",
+    "no_data": "No data available"
+  },
+  "header": {
+    "login": "Login",
+    "connect_gemini": "Connect Gemini",
+    "profile": "Profile",
+    "user": "User",
+    "change_language": "Change language",
+    "vietnamese": "Tiếng Việt",
+    "english": "English"
+  },
+  "popup": {
+    "connect_gemini_title": "Connect to Gemini",
+    "connect_gemini_description": "Connect your account to Gemini to enable AI-powered features and enhanced learning experiences.",
+    "cancel": "Cancel",
+    "connect_gemini": "Connect Gemini"
+  },
+  "auth": {
+    "sign_in_with_google": "Sign in with Google",
+    "continue_with_google": "Continue with Google",
+    "welcome_back": "Welcome back! Sign in securely with Google",
+    "terms_privacy": "By continuing, you agree to our Terms of Service and Privacy Policy."
+  },
+  "login": {
+    "welcome_back": "Welcome back",
+    "sign_in_google": "Sign in securely with Google",
+    "terms_privacy": "By continuing, you agree to our Terms of Service and Privacy Policy."
+  },
+  "sidebar": {
+    "courses": "Courses",
+    "new_chat": "New chat",
+    "chat": "Chat",
+    "files": "Files",
+    "open_sidebar": "Open sidebar",
+    "collapse_sidebar": "Collapse sidebar",
+    "delete_conversation": "Delete conversation",
+    "no_conversations": "No conversations yet.",
+    "deleting_conversation": "Deleting conversation...",
+    "delete_conversation_failed": "Failed to delete conversation.",
+    "conversation_deleted": "Conversation deleted.",
+    "confirm_delete_conversation": "Are you sure you want to delete this conversation?",
+    "empty_folder": "Empty folder",
+    "loading": "Loading...",
+    "error_loading_files": "Error loading files",
+    "upload_file": "Upload file",
+    "upload_file_to_folder": "Upload file to this folder"
+  }
+}

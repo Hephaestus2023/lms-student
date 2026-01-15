@@ -1,0 +1,225 @@
+{
+  "AiEducation": {
+    "hero": {
+      "tag": "🎓 Nền tảng giáo dục ứng dụng AI",
+      "title": "LearnTech - Tương lai của giáo dục",
+      "subtitle": "Học tập cá nhân hóa. Phân phối thông minh. Tác động quy mô.",
+      "description": "LearnTech là nền tảng AI tiên tiến được phát triển bởi Hephaestus Technology, nhằm cách mạng hóa cách giáo dục được truyền tải, quản lý và trải nghiệm. LearnTech giúp các cơ sở giáo dục, nhà cung cấp nội dung và tổ chức đào tạo tự động hóa thông minh, học tập thích ứng và phân tích theo thời gian thực."
+    },
+    "featuresSection": {
+      "title": "💡 LearnTech mang đến điều gì?",
+      "description": "Giải pháp AI cho giáo dục & đào tạo."
+    },
+    "features": {
+      "aiContentManagement": {
+        "title": "Tiết kiệm thời gian soạn bài/ chuẩn bị bài cho giảng viên",
+        "description": "Hệ thống hỗ trợ giảng viên tự động hóa việc lên kế hoạch và tổ chức nội dung bài giảng, giúp tiết kiệm thời gian chuẩn bị mà vẫn đảm bảo chất lượng và tính cá nhân hóa cao."
+      },
+      "adaptiveLearning": {
+        "title": "Tự động chấm điểm và cung cấp phản hồi theo thời gian thực, giảm tải công việc hành chính cho giáo viên.",
+        "description": "LearnTech sử dụng AI để tự động chấm điểm bài làm và cung cấp phản hồi tức thì cho người học, giúp giáo viên giảm thiểu khối lượng công việc thủ công và tập trung vào chuyên môn giảng dạy."
+      },
+      "realTimeAnalytics": {
+        "title": "Triển khai diễn đàn học tập cho học viên, xây dựng nội dung SEO và truyền thông trong quá trình giảng dạy",
+        "description": "Tích hợp diễn đàn thảo luận để tăng tính tương tác, đồng thời hỗ trợ tạo nội dung chuẩn SEO phục vụ cho giảng dạy, truyền thông và xây dựng thương hiệu giáo dục cá nhân hoặc tổ chức."
+      },
+      "seamlessIntegration": {
+        "title": "AI trợ lý học tập cho học viên",
+        "description": "Trợ lý học tập AI theo dõi tiến độ, trả lời câu hỏi và đưa ra gợi ý học tập cá nhân hóa theo thời gian thực, giúp học viên duy trì động lực và nâng cao hiệu quả tiếp thu."
+      }
+    },
+    "benefitsSection": {
+      "heading": "🚀 Năng lực cốt lõi",
+      "description": "Tính năng mạnh mẽ do AI dẫn dắt để nâng cao trải nghiệm giáo dục",
+      "badge": "EDTECH AI"
+    },
+    "benefits": {
+      "automatedCourseCustomization": {
+        "title": "Tùy biến khóa học tự động",
+        "description": "Tạo lộ trình học tập, câu hỏi trắc nghiệm và phản hồi cá nhân hóa ở quy mô lớn."
+      },
+      "intelligentPerformanceMonitoring": {
+        "title": "Giám sát hiệu suất thông minh",
+        "description": "Dự đoán kết quả học tập và can thiệp kịp thời với cảnh báo thông minh từ AI."
+      },
+      "aiTutoringAssistant": {
+        "title": "Trợ lý gia sư AI",
+        "description": "Học viên có thể đặt câu hỏi và nhận hỗ trợ tức thì từ gia sư ảo thông minh của LearnTech."
+      },
+      "enterpriseGradeComplianceSecurity": {
+        "title": "Bảo mật & tuân thủ cấp doanh nghiệp",
+        "description": "Tuân thủ các tiêu chuẩn giáo dục và quy định bảo mật toàn cầu như FERPA, COPPA, và GDPR."
+      }
+    },
+    "stats": {
+      "lessonsGenerated": {
+        "label": "Bài học đã tạo",
+        "change": "+18% trong tháng này"
+      },
+      "avgEngagement": {
+        "label": "Tương tác trung bình",
+        "change": "+7% so với kỳ trước"
+      }
+    },
+    "whoIsItFor": {
+      "heading": "🎯 Ai nên dùng LearnTech?",
+      "subheading": "Giải pháp lý tưởng cho nhà lãnh đạo giáo dục muốn chuyển đổi bằng AI",
+      "items": {
+        "schools": "Trường học & đại học nâng cấp từ nền tảng tĩnh sang hệ thống thông minh",
+        "corporate": "Đội ngũ đào tạo doanh nghiệp cần mở rộng quy mô đào tạo và nâng cao hiệu quả",
+        "edtech": "Nhà cung cấp EdTech tìm kiếm nền tảng AI mạnh mẽ để vận hành sản phẩm giáo dục"
+      }
+    }
+  },
+  "AiArchitectEngineering": {
+    "hero": {
+      "tag": "🏗️ AEC Agent bởi Hephaestus Technology",
+      "title": "Trợ lý kiến trúc & tuân thủ ứng dụng AI",
+      "subtitle": "Xác thực thiết kế thông minh. Đảm bảo quy chuẩn. Trí tuệ tổ chức.",
+      "description": "AEC Agent là giải pháp AI cấp doanh nghiệp được phát triển dành riêng cho ngành kiến trúc, kỹ thuật và xây dựng (AEC). Giải pháp tích hợp mượt mà vào quy trình BIM để tự động kiểm tra quy chuẩn, tối ưu hóa chất lượng thiết kế và học hỏi từ lịch sử dự án của bạn."
+    },
+    "features": [
+      {
+        "title": "Tự động chỉnh sửa mô hình Revit với đa tác nhân AI",
+        "description": "Tải lên file RVT và mô tả yêu cầu của bạn — hệ thống tác nhân thông minh sẽ tự động cập nhật mô hình theo đúng ý định thiết kế. Không cần thao tác thủ công, mọi thay đổi được thực hiện nhanh chóng và chính xác bằng AI."
+      },
+      {
+        "title": "Chỉnh sửa file DWG tự động bằng ngôn ngữ tự nhiên",
+        "description": "Chỉ cần tải lên file DWG và nhập yêu cầu, tác nhân chuyên biệt sẽ tự động thực hiện các thay đổi cần thiết. Tiết kiệm thời gian xử lý bản vẽ và tập trung hơn vào sáng tạo thiết kế."
+      },
+      {
+        "title": "Ước tính chi phí tức thì từ mô hình BIM",
+        "description": "Trợ lý AI sẽ phân tích toàn bộ công trình và xuất ra bảng ước tính chi phí chi tiết dưới dạng file Excel — sẵn sàng tích hợp với hệ thống ngân sách hoặc đấu thầu của bạn."
+      },
+      {
+        "title": "Kiểm tra tuân thủ tự động kèm báo cáo PDF",
+        "description": "Phát hiện nhanh các vấn đề về quy chuẩn xây dựng và nhận gợi ý thiết kế thông minh, phù hợp với ngữ cảnh — ngay trong môi trường mô hình. Dễ dàng tải về báo cáo PDF để lưu trữ hoặc trình bày."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "Hỗ trợ trực tiếp định dạng RVT, DWG & IFC",
+        "description": "Không cần chuyển đổi hay xuất file — các tác nhân AI làm việc trực tiếp với dữ liệu BIM gốc để chỉnh sửa và phân tích mô hình."
+      },
+      {
+        "title": "Thư viện quy chuẩn xây dựng thông minh",
+        "description": "Luôn tuân thủ các quy chuẩn địa phương, quốc gia và quốc tế nhờ thư viện quy định được cập nhật và mở rộng liên tục."
+      },
+      {
+        "title": "Tích hợp trực tiếp vào phần mềm thiết kế",
+        "description": "Nhận phản hồi thiết kế, kiểm tra tuân thủ và cập nhật mô hình tự động ngay trong phần mềm như Revit — không cần chuyển đổi công cụ."
+      },
+      {
+        "title": "Học hỏi từ dự án trước đó",
+        "description": "Tác nhân AI ghi nhớ và học hỏi từ các mô hình cũ, giúp phát hiện lỗi lặp lại, gợi ý giải pháp hiệu quả và áp dụng kinh nghiệm thiết kế tốt nhất."
+      },
+      {
+        "title": "Chấm điểm độ đồng bộ và chất lượng thiết kế",
+        "description": "Đánh giá mức độ phù hợp của thiết kế với tiêu chuẩn nội bộ, yêu cầu khách hàng và quy chuẩn pháp lý — với hệ thống điểm rõ ràng và trực quan."
+      }
+    ],
+    "featuresSection": {
+      "title": "⚙️ Năng lực cốt lõi",
+      "description": "Tính năng AI mạnh mẽ được thiết kế riêng cho quy trình kiến trúc, kỹ thuật và xây dựng."
+    },
+    "benefitsSection": {
+      "heading": "🔧 Tính năng nổi bật",
+      "description": "Tích hợp hoàn hảo vào quy trình BIM hiện có của bạn",
+      "badge": "AEC AI"
+    },
+    "stats": [
+      {
+        "label": "Mô hình đã tự động hóa",
+        "value": "870+",
+        "change": "+22% trong tháng này"
+      },
+      {
+        "label": "Thời gian tiết kiệm",
+        "value": "38%",
+        "change": "so với quy trình truyền thống"
+      }
+    ],
+    "whoIsItFor": {
+      "heading": "👷‍♀️ Phù hợp với",
+      "subheading": "Tổ chức quản lý dự án thiết kế phức tạp và yêu cầu tuân thủ nghiêm ngặt",
+      "items": {
+        "architecture_firms": "Các công ty kiến trúc muốn tự động hóa thiết kế và lưu giữ tri thức nội bộ",
+        "engineering_teams": "Nhóm kỹ thuật quản lý bộ quy tắc phức tạp và dự án lặp lại",
+        "construction_firms": "Doanh nghiệp xây dựng cần giảm RFI và chậm trễ do lỗi thiết kế",
+        "large_enterprises": "Tập đoàn lớn với hàng thập kỷ dữ liệu thiết kế và quy trình vận hành phức tạp"
+      }
+    }
+  },
+  "AiDigitalMarketing": {
+    "hero": {
+      "tag": "🤖 Đại lý Marketing AI",
+      "title": "CHOW - Đại lý Marketing AI của bạn",
+      "subtitle": "Thông minh. Liền mạch. Tự vận hành.",
+      "description": "Biến đổi marketing kỹ thuật số của bạn từ công việc thủ công sang hoạt động thông minh, tự động hoàn toàn, giúp khởi chạy, quản lý và tối ưu chiến dịch mà không cần động tay."
+    },
+    "features": {
+      "aiDrivenCms": {
+        "title": "Huấn luyện AI agent xây dựng nội dung bền vững, đem lại traffic cho doanh nghiệp",
+        "description": "CHOW giúp doanh nghiệp huấn luyện AI để tạo ra nội dung phù hợp với thương hiệu, có khả năng duy trì giá trị lâu dài và tăng trưởng lượng truy cập một cách ổn định."
+      },
+      "automatedCampaign": {
+        "title": "Tự động hóa marketing đa kênh Facebook, Instagram, Linkedin",
+        "description": "Tự động triển khai chiến dịch marketing trên nhiều nền tảng xã hội với nội dung tùy chỉnh phù hợp cho từng kênh, đảm bảo hiệu quả tiếp cận và tiết kiệm thời gian."
+      },
+      "socialIntegration": {
+        "title": "Tối ưu nội dung dựa trên cơ sở dữ liệu content có sẵn của doanh nghiệp",
+        "description": "CHOW tận dụng nguồn nội dung hiện có của doanh nghiệp để đề xuất, tái sử dụng và tối ưu nội dung phù hợp với mục tiêu kinh doanh và từng phân khúc khách hàng."
+      },
+      "dataDrivenPersonalization": {
+        "title": "Cá Nhân Hóa Dựa Trên Dữ Liệu",
+        "description": "CHOW kết nối trực tiếp với cơ sở dữ liệu người dùng của bạn, phân tích hành vi và phân khúc để tạo nội dung phù hợp với từng đối tượng — tăng tương tác và ROI."
+      }
+    },
+    "featuresSection": {
+      "title": "⚙️ Những gì chúng tôi cung cấp",
+      "description": "Giải pháp AI cho digital marketing"
+    },
+    "benefitsSection": {
+      "heading": "💼 Xây dựng cho Doanh nghiệp",
+      "description": "CHOW được thiết kế riêng cho các tổ chức lớn cần tự động hóa marketing phức tạp ở quy mô lớn, mà không làm mất chất lượng hay kiểm soát.",
+      "badge": "ENTERPRISE AI"
+    },
+    "benefits": {
+      "effortlessScalability": {
+        "title": "Mở Rộng Dễ Dàng",
+        "description": "Chạy nhiều chiến dịch phức tạp cùng lúc mà không cần giám sát thủ công"
+      },
+      "zeroLearningCurve": {
+        "title": "Không Cần Học",
+        "description": "Onboarding đơn giản, giao diện trực quan, tự động hoàn toàn"
+      },
+      "enterpriseReady": {
+        "title": "Sẵn Sàng Cho Doanh Nghiệp",
+        "description": "Xây dựng với bảo mật, tuân thủ và tính linh hoạt tích hợp cao"
+      },
+      "alwaysOnOptimization": {
+        "title": "Tối Ưu Liên Tục",
+        "description": "CHOW liên tục cải tiến nội dung và chiến lược dựa trên hiệu suất thời gian thực"
+      }
+    },
+    "stats": {
+      "generated": {
+        "label": "Đã tạo"
+      },
+      "engagement": {
+        "label": "Tương tác"
+      }
+    },
+    "whoIsItFor": {
+      "heading": "🎯 Ai là đối tượng sử dụng CHOW?",
+      "subheading": "Giải pháp hoàn hảo cho doanh nghiệp với nhu cầu marketing phức tạp",
+      "items": {
+        "marketingLeaders": "Lãnh đạo marketing doanh nghiệp tìm kiếm tự động hóa mà không mất kiểm soát",
+        "largeTeams": "Đội ngũ quản lý cơ sở dữ liệu lớn và cần nội dung cá nhân hóa quy mô lớn",
+        "businesses": "Doanh nghiệp muốn tối ưu hóa vận hành trên các nền tảng mạng xã hội lớn"
+      }
+    }
+  },
+  "Book a demo": "Đặt lịch demo",
+  "Download overview": "Tải về tài liệu tổng quan"
+}

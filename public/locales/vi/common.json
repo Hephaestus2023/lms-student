@@ -1,0 +1,171 @@
+{
+  "language": "Ngôn ngữ",
+  "and": "và",
+  "welcome": "Giới thiệu LMS Student",
+  "ai_assistant_introduction": "Nơi học tập trực tuyến hiện đại, đơn giản và hiệu quả.",
+  "start_now": "Bắt đầu học ngay",
+  "actions": {
+    "edit": "Sửa",
+    "delete": "Xóa",
+    "save": "Lưu",
+    "preview": "Xem trước",
+    "next": "Tiếp tục",
+    "back": "Quay lại",
+    "complete": "Hoàn thành",
+    "view_all": "Xem tất cả",
+    "view_detail": "Xem chi tiết",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "create": "Tạo ngay",
+    "retry": "Thử lại"
+  },
+  "popup": {
+    "connect_gemini_title": "Kết nối với Gemini",
+    "connect_gemini_description": "Kết nối tài khoản của bạn với Gemini để sử dụng các tính năng AI và trải nghiệm học tập nâng cao.",
+    "cancel": "Hủy",
+    "connect_gemini": "Kết nối Gemini"
+  },
+  "form": {
+    "title": "Tiêu đề",
+    "content": "Nội dung",
+    "description": "Chi tiết",
+    "author": "Tác giả",
+    "duration": "Thời gian",
+    "level": "Cấp độ",
+    "tags": "Thẻ",
+    "name": "Tên",
+    "status": "Trạng thái",
+    "operation": "Thao tác",
+    "input_placeholder": "Nhập nội dung tại đây...",
+    "select_file": "Bạn có thể kéo & thả file vào đây",
+    "course": "Khóa học",
+    "drop_here": "Thả file vào đây"
+  },
+  "sidebar": {
+    "courses": "Khóa học"
+  },
+  "navigation": {
+    "overview": "Tổng quan",
+    "setting": "Cài đặt",
+    "profile": "Hồ sơ"
+  },
+  "table": {
+    "joined_date": "Ngày tham gia"
+  },
+  "auth": {
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "forgot_password": "Quên mật khẩu",
+    "login_description": "Vui lòng nhập email và mật khẩu để đăng nhập",
+    "password": "Mật khẩu",
+    "input_password": "Nhập mật khẩu",
+    "confirm_password": "Xác nhận mật khẩu",
+    "input_confirm_password": "Xác nhận mật khẩu của bạn",
+    "dont_have_account": "Chưa có tài khoản?",
+    "already_have_account": "Đã có tài khoản?",
+    "full_name": "Họ và tên",
+    "input_full_name": "Nhập họ và tên của bạn",
+    "register_description": "Vui lòng điền thông tin để tạo tài khoản mới",
+    "agree_to": "Tôi đồng ý với",
+    "terms_conditions": "Điều khoản và Điều kiện",
+    "privacy_policy": "Chính sách bảo mật",
+    "reset_password": "Đặt lại mật khẩu",
+    "reset_password_description": "Vui lòng nhập email của bạn để nhận liên kết đặt lại mật khẩu",
+    "redirect_to_login": "Về trang đăng nhập",
+    "reset_link_sent": "Liên kết đặt lại mật khẩu đã được gửi đến email của bạn",
+    "reset_password_success": "Mật khẩu của bạn đã được đặt lại thành công. Bạn có thể đăng nhập bằng mật khẩu mới.",
+    "new_password": "Mật khẩu mới",
+    "input_new_password": "Nhập mật khẩu mới",
+    "confirm_new_password": "Xác nhận mật khẩu mới",
+    "input_confirm_new_password": "Xác nhận mật khẩu mới của bạn",
+    "change_password": "Đổi mật khẩu"
+  },
+  "landing": {
+    "title": "Giới thiệu LMS AI",
+    "desc": "Trợ lý giúp bạn tạo nhanh tài nguyên LMS: syllabus, bài giảng, quiz/assignment và cấu hình lớp học. Hỏi bất kỳ điều gì.",
+    "placeholder": "Hỏi bất kỳ điều gì về LMS…",
+    "hint": "Enter để gửi • Shift + Enter để xuống dòng • Có thể đính kèm tệp",
+    "exportTitle": "Xuất bản từ cuộc trò chuyện",
+    "exportAria": "Xuất bản khóa học",
+    "sendAria": "Gửi",
+    "attachTitle": "Chọn tệp đính kèm",
+    "loading": "Đang soạn trả lời…",
+    "error": "Xin lỗi, có lỗi xảy ra khi tạo phản hồi.",
+    "suggestions": [
+      "Tạo syllabus cho khoá React nâng cao",
+      "Sinh 10 câu quiz về HTTP & REST",
+      "Gợi ý workflow giao bài assignment",
+      "Viết landing page khóa học AI"
+    ],
+    "mode": {
+      "normal": "Hỏi đáp",
+      "generate": "Tạo khóa học"
+    },
+    "connectGemini": {
+      "title": "Kết nối Gemini",
+      "connect_desc": "Xác nhận cho phép hệ thống kết nối với Gemini để tạo khóa học và trả lời nâng cao.",
+      "disconnect_desc": "Bạn có chắc muốn ngắt kết nối khỏi Gemini? Một số tính năng AI có thể bị hạn chế.",
+      "connect": "Kết nối",
+      "disconnect": "Ngắt kết nối",
+      "connected": "Đã kết nối Gemini"
+    }
+  },
+  "window": {
+    "confirm_close": "Nội dung của bạn chưa được lưu. Bạn có chắc muốn thoát không?"
+  },
+  "chat": {
+    "ai_pending_message": {
+      "step_1": "Đang tiếp nhận yêu cầu",
+      "step_2": "Đang phân tích yêu cầu",
+      "step_3": "Đang chuẩn bị nội dung"
+    }
+  },
+  "toast": {
+    "update": {
+      "success": "Cập nhật thành công",
+      "error": "Lỗi khi cập nhật! Vui lòng thử lại sau",
+      "limit_day": "Số ngày truy cập phải nằm trong khoảng từ 30 đến 90 ngày."
+    },
+    "delete": {
+      "success": "Xóa thành công",
+      "error": "Lỗi khi xóa! Vui lòng thử lại sau",
+      "course-error": "Không thể xóa khóa học đã có học viên tham gia!"
+    },
+    "create": {
+      "success": "Tạo thành công",
+      "error": "Lỗi khi tạo! Vui lòng thử lại sau"
+    },
+    "send": {
+      "success": "Gửi thành công",
+      "error": "Lỗi khi gửi! Vui lòng thử lại sau"
+    },
+    "save": {
+      "success": "Lưu nội dung thành công",
+      "error": "Lỗi khi lưu! Vui lòng thử lại sau"
+    },
+    "upload": {
+      "limit": "File quá lớn! Vui lòng chọn file PDF nhỏ hơn 10MB",
+      "success": "Tải lên thành công",
+      "error": "Lỗi khi tải lên! Vui lòng thử lại sau"
+    },
+    "request": {
+      "success": "Gửi yêu cầu thành công",
+      "error": "Lỗi khi gửi yêu cầu! Vui lòng thử lại sau"
+    }
+  },
+  "day_of_week": {
+    "monday": "Thứ hai",
+    "tuesday": "Thứ ba",
+    "wednesday": "Thứ tư",
+    "thursday": "Thứ năm",
+    "friday": "Thứ sáu",
+    "saturday": "Thứ bảy",
+    "sunday": "Chủ nhật"
+  },
+  "assistant": {
+    "hello": "Xin chào! Tôi có thể giúp bạn điều gì?",
+    "assistant_desc": "Luôn sẵn sàng giúp bạn",
+    "placeholder": "Hãy hỏi bất kỳ câu hỏi nào về LMS..."
+  }
+}

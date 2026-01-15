@@ -1,0 +1,179 @@
+{
+  "formConsultingRegistration": {
+    "labels": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "estimatedBudget": "Estimated Budget",
+      "summary": "Quick Summary"
+    },
+    "placeholders": {
+      "name": "Enter your name",
+      "email": "Enter your email",
+      "phone": "Enter your phone number",
+      "estimatedBudget": "Enter your budget",
+      "summary": "Enter a brief summary"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "phoneRequired": "Phone number is required",
+      "budgetRequired": "Estimated budget is required",
+      "budgetMin": "Budget must be greater than 0",
+      "summaryRequired": "Summary is required"
+    },
+    "buttons": {
+      "submit": "Get in Touch Now"
+    }
+  },
+  "toasts": {
+    "loading": "Submitting your information...",
+    "success": "Thank you for your submission! We will review your information and contact you soon.",
+    "error": "An error occurred. Please try again later."
+  },
+  "formsSelection": {
+    "title": "How can we help you with AI?",
+    "select": {
+      "availableApplication": "I have an application in mind",
+      "learnMore": "I want to learn more about what AI can do"
+    }
+  },
+  "formConsultingRegistrationAiSolution": {
+    "labels": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone (Optional)",
+      "businessName": "Business/Project Name",
+      "projectDescription": "Project Description",
+      "hasPlatform": "Do you already have a platform for this project?",
+      "platformDetails": "Platform Details",
+      "technologies": "What technologies are currently in use?",
+      "aiGoals": "What do you want the AI to do?",
+      "aiPlatforms": "AI Tools or Platforms you are interested in?",
+      "hasData": "Do you have data available for the AI system to use?",
+      "dataDetails": "Data Description",
+      "dataType": "Is the data structured, unstructured, or both?",
+      "aiUsers": "Who will interact with the AI system?",
+      "userInteraction": "How do you envision users interacting with the AI?",
+      "deployment": "Where will the AI system be deployed?",
+      "expectedUsers": "How many users or requests do you expect to handle?",
+      "timeline": "What is your expected timeline for this project?",
+      "budget": "Do you have a budget in mind for the integration?",
+      "additionalInfo": "Additional Information"
+    },
+    "placeholders": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "phone": "Your Phone",
+      "businessName": "Your Business or Project Name",
+      "projectDescription": "Briefly describe your project goals",
+      "platformDetails": "Please specify your platform",
+      "technologies": "Technologies currently used",
+      "aiGoals": "Describe the AI goal",
+      "aiPlatforms": "e.g., OpenAI, Google AI, AWS",
+      "dataDetails": "Please describe your data",
+      "userInteraction": "e.g., web form, app, API",
+      "deployment": "Cloud, on-premises, hybrid",
+      "expectedUsers": "Number of users or requests",
+      "timeline": "Project timeline",
+      "budget": "Budget for AI integration",
+      "additionalInfo": "Any other relevant details"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email format",
+      "businessNameRequired": "Business/Project name is required",
+      "projectDescriptionRequired": "Project description is required",
+      "hasPlatformRequired": "This field is required",
+      "platformDetailsRequired": "Please specify the platform",
+      "technologiesRequired": "This field is required",
+      "aiGoalsRequired": "This field is required",
+      "hasDataRequired": "This field is required",
+      "dataDetailsRequired": "This field is required",
+      "dataTypeRequired": "This field is required",
+      "aiUsersRequired": "This field is required",
+      "userInteractionRequired": "This field is required",
+      "deploymentRequired": "This field is required",
+      "expectedUsersRequired": "This field is required",
+      "timelineRequired": "This field is required",
+      "budgetRequired": "This field is required"
+    },
+    "buttons": {
+      "submit": "Submit"
+    }
+  },
+  "formCta": {
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "fullNameRequired": "Full name is required",
+
+    "contactMethod": "Preferred Method of Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "emailPlaceholder": "Enter your email",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Invalid email address",
+    "phonePlaceholder": "Enter your phone number",
+    "phoneRequired": "Phone number is required",
+    "phoneInvalid": "Invalid phone number",
+
+    "company": "Company Name (Optional)",
+    "companyPlaceholder": "Enter your company name",
+
+    "serviceLabel": "Service you are interested in",
+    "serviceRequired": "Please select at least one service",
+
+    "services": {
+      "marketing": "Digital Transformation in Marketing",
+      "data": "Data Analysis and Performance Optimization",
+      "ecommerce": "E-commerce Development",
+      "system": "In-house CRM, ERP, and SaaS System Development",
+      "ai": "AI, Cloud, and Data Analytics Applications"
+    },
+
+    "referralLabel": "How did you hear about us?",
+    "referralPlaceholder": "-- Please select --",
+    "referrals": {
+      "google": "Google",
+      "social": "Social Media",
+      "friend": "Friend/Referral",
+      "event": "Event/Workshop",
+      "other": "Other"
+    },
+
+    "submit": "Contact"
+  },
+  "formBookDemo": {
+    "labels": {
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message"
+    },
+    "placeholders": {
+      "email": "Enter your email",
+      "subject": "-- Please select --",
+      "message": "Enter your message"
+    },
+    "errors": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email address",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required"
+    },
+    "options": {
+      "technicalSupport": "Technical Support",
+      "featureRequests": "Feature Requests",
+      "fileCompatibility": "File Compatibility",
+      "feedbackRatings": "Feedback and Ratings",
+      "trainingTutorials": "Training and Tutorials",
+      "apiIntegration": "API Integration",
+      "performanceIssues": "Performance Issues",
+      "others": "Others"
+    },
+    "buttons": {
+      "submit": "Submit"
+    }
+  }
+}

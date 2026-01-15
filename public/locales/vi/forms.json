@@ -1,0 +1,179 @@
+{
+  "formConsultingRegistration": {
+    "labels": {
+      "name": "Họ và tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "estimatedBudget": "Ngân sách",
+      "summary": "Tóm tắt nhanh"
+    },
+    "placeholders": {
+      "name": "Nhập họ và tên của bạn",
+      "email": "Nhập email của bạn",
+      "phone": "Nhập số điện thoại của bạn",
+      "estimatedBudget": "Nhập ngân sách dự kiến",
+      "summary": "Nhập mô tả ngắn gọn"
+    },
+    "errors": {
+      "nameRequired": "Họ và tên là bắt buộc",
+      "emailRequired": "Email là bắt buộc",
+      "emailInvalid": "Định dạng email không hợp lệ",
+      "phoneRequired": "Số điện thoại là bắt buộc",
+      "budgetRequired": "Ngân sách dự kiến là bắt buộc",
+      "budgetMin": "Ngân sách phải lớn hơn 0",
+      "summaryRequired": "Tóm tắt là bắt buộc"
+    },
+    "buttons": {
+      "submit": "Liên hệ ngay"
+    }
+  },
+  "toasts": {
+    "loading": "Đang gửi thông tin của bạn...",
+    "success": "Cảm ơn bạn đã gửi thông tin! Chúng tôi sẽ xem xét và liên hệ với bạn sớm.",
+    "error": "Đã có lỗi xảy ra. Vui lòng thử lại sau!"
+  },
+  "formsSelection": {
+    "title": "Chúng tôi có thể hỗ trợ bạn gì với AI?",
+    "select": {
+      "availableApplication": "Tôi đã có ý tưởng ứng dụng cụ thể",
+      "learnMore": "Tôi muốn tìm hiểu thêm về những gì AI có thể làm được"
+    }
+  },
+  "formConsultingRegistrationAiSolution": {
+    "labels": {
+      "name": "Họ và tên",
+      "email": "Email",
+      "phone": "Số điện thoại (Không bắt buộc)",
+      "businessName": "Tên doanh nghiệp/Dự án",
+      "projectDescription": "Mô tả dự án",
+      "hasPlatform": "Bạn đã có nền tảng cho dự án này chưa?",
+      "platformDetails": "Chi tiết nền tảng",
+      "technologies": "Các công nghệ đang sử dụng",
+      "aiGoals": "Bạn muốn AI thực hiện những gì?",
+      "aiPlatforms": "Bạn quan tâm đến công cụ hoặc nền tảng AI nào?",
+      "hasData": "Bạn có dữ liệu để hệ thống AI sử dụng không?",
+      "dataDetails": "Mô tả dữ liệu",
+      "dataType": "Dữ liệu có cấu trúc, không cấu trúc hay cả hai?",
+      "aiUsers": "Ai sẽ tương tác với hệ thống AI?",
+      "userInteraction": "Bạn hình dung người dùng sẽ tương tác với AI như thế nào?",
+      "deployment": "Hệ thống AI sẽ được triển khai ở đâu?",
+      "expectedUsers": "Bạn dự kiến có bao nhiêu người dùng hoặc yêu cầu xử lý?",
+      "timeline": "Thời gian dự kiến để triển khai dự án?",
+      "budget": "Bạn có ngân sách dự kiến cho tích hợp AI không?",
+      "additionalInfo": "Thông tin bổ sung"
+    },
+    "placeholders": {
+      "name": "Nhập họ tên của bạn",
+      "email": "Nhập email của bạn",
+      "phone": "Nhập số điện thoại của bạn",
+      "businessName": "Tên doanh nghiệp hoặc dự án của bạn",
+      "projectDescription": "Mô tả ngắn gọn mục tiêu dự án của bạn",
+      "platformDetails": "Vui lòng nêu rõ nền tảng của bạn",
+      "technologies": "Các công nghệ bạn đang sử dụng",
+      "aiGoals": "Mô tả mục tiêu ứng dụng AI",
+      "aiPlatforms": "Ví dụ: OpenAI, Google AI, AWS",
+      "dataDetails": "Vui lòng mô tả dữ liệu bạn có",
+      "userInteraction": "Ví dụ: biểu mẫu web, ứng dụng, API",
+      "deployment": "Cloud, tại chỗ (on-premises), kết hợp (hybrid)",
+      "expectedUsers": "Số lượng người dùng hoặc yêu cầu dự kiến",
+      "timeline": "Thời gian triển khai dự án",
+      "budget": "Ngân sách cho tích hợp AI",
+      "additionalInfo": "Bất kỳ thông tin liên quan nào khác"
+    },
+    "errors": {
+      "nameRequired": "Vui lòng nhập họ và tên",
+      "emailRequired": "Vui lòng nhập email",
+      "emailInvalid": "Định dạng email không hợp lệ",
+      "businessNameRequired": "Vui lòng nhập tên doanh nghiệp hoặc dự án",
+      "projectDescriptionRequired": "Vui lòng mô tả dự án",
+      "hasPlatformRequired": "Vui lòng chọn một tùy chọn",
+      "platformDetailsRequired": "Vui lòng nêu rõ nền tảng bạn đang sử dụng",
+      "technologiesRequired": "Vui lòng nhập các công nghệ hiện đang sử dụng",
+      "aiGoalsRequired": "Vui lòng nhập mục tiêu ứng dụng AI",
+      "hasDataRequired": "Vui lòng chọn một tùy chọn",
+      "dataDetailsRequired": "Vui lòng mô tả dữ liệu",
+      "dataTypeRequired": "Vui lòng chọn loại dữ liệu",
+      "aiUsersRequired": "Vui lòng chọn đối tượng tương tác",
+      "userInteractionRequired": "Vui lòng mô tả cách người dùng sẽ tương tác với AI",
+      "deploymentRequired": "Vui lòng nhập nơi triển khai hệ thống AI",
+      "expectedUsersRequired": "Vui lòng nhập số lượng người dùng hoặc yêu cầu xử lý",
+      "timelineRequired": "Vui lòng nhập thời gian dự kiến của dự án",
+      "budgetRequired": "Vui lòng nhập ngân sách dự kiến"
+    },
+    "buttons": {
+      "submit": "Gửi thông tin"
+    }
+  },
+  "formCta": {
+    "fullName": "Họ và tên",
+    "fullNamePlaceholder": "Nhập họ và tên của bạn",
+    "fullNameRequired": "Vui lòng nhập họ và tên",
+
+    "contactMethod": "Phương thức liên hệ ưu tiên",
+    "email": "Email",
+    "phone": "Số điện thoại",
+    "emailPlaceholder": "Nhập email của bạn",
+    "emailRequired": "Vui lòng nhập email",
+    "emailInvalid": "Email không hợp lệ",
+    "phonePlaceholder": "Nhập số điện thoại của bạn",
+    "phoneRequired": "Vui lòng nhập số điện thoại",
+    "phoneInvalid": "Số điện thoại không hợp lệ",
+
+    "company": "Tên công ty (không bắt buộc)",
+    "companyPlaceholder": "Nhập tên công ty của bạn",
+
+    "serviceLabel": "Dịch vụ bạn quan tâm",
+    "serviceRequired": "Vui lòng chọn ít nhất một dịch vụ",
+
+    "services": {
+      "marketing": "Chuyển đổi số trong Marketing",
+      "data": "Phân tích dữ liệu và tối ưu hiệu suất",
+      "ecommerce": "Phát triển thương mại điện tử",
+      "system": "Phát triển hệ thống CRM, ERP và SaaS nội bộ",
+      "ai": "Ứng dụng AI, Cloud và Phân tích dữ liệu"
+    },
+
+    "referralLabel": "Bạn biết đến chúng tôi qua đâu?",
+    "referralPlaceholder": "-- Vui lòng chọn --",
+    "referrals": {
+      "google": "Google",
+      "social": "Mạng xã hội",
+      "friend": "Bạn bè/Giới thiệu",
+      "event": "Sự kiện/Hội thảo",
+      "other": "Khác"
+    },
+
+    "submit": "Liên hệ"
+  },
+  "formBookDemo": {
+    "labels": {
+      "email": "Email",
+      "subject": "Chủ đề",
+      "message": "Tin nhắn"
+    },
+    "placeholders": {
+      "email": "Nhập email của bạn",
+      "subject": "Chọn một chủ đề",
+      "message": "Nhập tin nhắn của bạn"
+    },
+    "errors": {
+      "emailRequired": "Vui lòng nhập email",
+      "emailInvalid": "Email không hợp lệ",
+      "subjectRequired": "Vui lòng chọn chủ đề",
+      "messageRequired": "Vui lòng nhập tin nhắn"
+    },
+    "options": {
+      "technicalSupport": "Hỗ trợ kỹ thuật",
+      "featureRequests": "Yêu cầu tính năng",
+      "fileCompatibility": "Tương thích tệp",
+      "feedbackRatings": "Phản hồi và đánh giá",
+      "trainingTutorials": "Đào tạo và hướng dẫn",
+      "apiIntegration": "Tích hợp API",
+      "performanceIssues": "Vấn đề hiệu suất",
+      "others": "Khác"
+    },
+    "buttons": {
+      "submit": "Gửi"
+    }
+  }
+}
